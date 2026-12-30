@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#241713">
+    <meta name="description" content="Conheça os cafés Grão Nobre, suas histórias e os diferentes jeitos de apreciar uma boa xícara.">
+    <title>Grão Nobre | A força que nos move a cada dia</title>
+    <link rel="stylesheet" href="./fontes.css">
+    <link rel="stylesheet" href="./estilos.css">
+    <link rel="icon" href="./assets/icon.jpg" type="image/png">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div id="inicio" class="ancora-inicio" aria-hidden="true"></div>
+
+    <header class="cabecalho">
+      <div class="cabecalho-conteudo">
+        <nav class="navegacao-desktop navegacao-esquerda" aria-label="Navegação principal">
+          <a href="index.html" class="atual" aria-current="location">Início</a>
+          <a href="pages/Historia/historia.html">Nossa história</a>
+          <a href="pages/Produtos/produtos.html">Produtos</a>
+        </nav>
+        <a class="marca-cabecalho" href="index.html" aria-label="Grão Nobre, início">
+          <img src="./assets/marca-cabecalho.png" alt="Grão Nobre">
+        </a>
+        <nav class="navegacao-desktop navegacao-direita" aria-label="Navegação complementar">
+          <a href="pages/Blog/blog.html">Blog</a>
+          <a href="pages/Faq/faq.html">FAQ</a>
+          <a href="pages/Contato/contato.html">Contato</a>
+        </nav>
+        <button class="alternar-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-celular">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav id="menu-celular" class="navegacao-celular" aria-label="Navegação no celular" hidden>
+        <a href="index.html" class="atual" aria-current="location">Início</a>
+        <a href="pages/Historia/historia.html">Nossa história</a>
+        <a href="pages/Produtos/produtos.html">Produtos</a>
+        <a href="pages/Blog/blog.html">Blog</a>
+        <a href="pages/Faq/faq.html">FAQ</a>
+        <a href="pages/Contato/contato.html">Contato</a>
+      </nav>
+    </header>
+
+    <main id="conteudo">
+      <section class="destaque" aria-labelledby="titulo-destaque">
+        <video class="video-destaque" id="video-destaque" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
+          <source src="assets/video/video.mp4" type="video/mp4">
+        </video>
+        <div class="sobreposicao-destaque" aria-hidden="true"></div>
+        <div class="destaque-conteudo">
+          <h1 id="titulo-destaque">MAIS QUE CAFÉ.<br>ENERGIA PARA IR ALÉM.</h1>
+          <a class="link-historia">
+            Conheça a nossa história
+            <img class="seta seta-baixo" src="./assets/seta-baixo.svg" alt="">
+          </a>
+        </div>
+        <img class="curva-destaque" src="./assets/curva-creme.svg" alt="">
+        <img class="traco-destaque" src="./assets/traco-coral.svg" alt="">
+      </section>
+
+      <section id="historia" class="historia" aria-labelledby="titulo-historia">
+        <div class="historia-conteudo">
+          <div class="historia-texto">
+            <h2 id="titulo-historia">Mais que café, momentos<br class="quebra-historia"> que despertam os sentidos –<br class="quebra-historia"> Uma paixão em cada xícara.</h2>
+            <p>Com o aroma de um bom café e o cuidado em cada detalhe, nossa marca transforma pequenos momentos em experiências especiais. Grãos selecionados, sabor marcante e qualidade em cada xícara, levando até você o verdadeiro prazer de apreciar um bom café.</p>
+            <button class="botao-principal" href="pages/Historia/historia.html" type="button" data-historia>
+              Conheça nossa história
+              <img class="seta" src="./assets/seta-direita.svg" alt="">
+            </button>
+          </div>
+          <img class="historia-imagem" src="./assets/graos-historia.png" alt="Grãos de café caindo sobre uma cesta de grãos torrados">
+        </div>
+      </section>
+
+      <section id="produtos" class="produtos" aria-labelledby="titulo-produtos">
+        <img class="produtos-fundo" src="./assets/colecao-cafes.png" alt="">
+        <img class="curva-produtos" src="./assets/curva-creme.svg" alt="">
+        <img class="traco-produtos" src="./assets/traco-coral-esquerda.svg" alt="">
+        <div class="produtos-titulo">
+          <h2 id="titulo-produtos">CADA GRÃO, UMA NOVA EXPERIÊNCIA.</h2>
+          <p>Descubra nossa seleção de cafés, desenvolvida para quem valoriza aroma, sabor e intensidade em cada xícara.</p>
+        </div>
+        <div class="opcoes-cafe" aria-label="Conheça os cafés">
+          <div class="opcao-cafe"><span>Intenso</span></div>
+          <div class="opcao-cafe"><span>Equilibrado</span></div>
+          <div class="opcao-cafe"><span>Doce</span></div>
+          <div class="opcao-cafe"><span>Amendoado</span></div>
+        </div>
+      </section>
+
+<section class="canecas" aria-label="Canecas Grão Nobre">
+  <img src="./assets/canecas.png" alt="Duas canecas personalizadas Grão Nobre">
+</section>
+
+      <section class="universo" id="universo" aria-labelledby="titulo-universo">
+        <div class="universo-conteudo">
+          <div class="universo-titulo">
+            <h2 id="titulo-universo">O universo do <span>café</span>.</h2>
+            <p>Descubra histórias, sabores, curiosidades e dicas para apreciar cada xícara.</p>
+          </div>
+          <div class="grade-artigos">
+            <button class="cartao-artigo" type="button" data-artigo="perfil">
+              <img src="./assets/artigo-perfil.png" alt="">
+              <span>Que tal descobrir qual café combina com você?</span>
+            </button>
+            <button class="cartao-artigo" type="button" data-artigo="preparo">
+              <img src="./assets/artigo-preparo.png" alt="">
+              <span>Você sabe como preparar um café perfeito?</span>
+            </button>
+            <button class="cartao-artigo" type="button" data-artigo="metodos">
+              <img src="./assets/artigo-metodos.png" alt="">
+              <span>Já experimentou diferentes formas de apreciar o café?</span>
+            </button>
+            <a href="pages/Blog/blog.html" class="botao-secundario">
+              Conheça nosso blog
+            </a>
+          </div>
+          <div class="universo-destaque">
+            <div>
+              <h2>O sabor que <span>aproxima</span> pessoas.</h2>
+              <p>Da primeira xícara ao último gole, queremos fazer parte dos seus melhores momentos. Conheça nossos cafés e descubra o prazer de cada detalhe.</p>
+            </div>
+            <img src="./assets/cafes-universo.png" alt="Cafés Grão Nobre entre grãos torrados">
+          </div>
+        </div>
+        <img class="mascote" src="./assets/mascotes.png" alt="">
+      </section>
+
+      <section class="secao-videos" aria-labelledby="titulo-videos">
+        <div class="painel-social">
+          <h2 id="titulo-videos">Faça parte do universo <span>Grão Nobre</span>!</h2>
+          <p>Acompanhe nossas novidades, descubra novos sabores e compartilhe sua paixão por café com a gente.</p>
+          <div class="grade-videos">
+            <button class="miniatura-video" type="button" data-video="0" aria-label="Reproduzir vídeo sobre o aroma dos grãos">
+              <img class="foto-video" src="./assets/video-aroma.png" alt="">
+              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+            </button>
+            <button class="miniatura-video" type="button" data-video="1" aria-label="Reproduzir vídeo sobre café passado na hora">
+              <img class="foto-video" src="./assets/video-cafe-passado.png" alt="">
+              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+            </button>
+            <button class="miniatura-video" type="button" data-video="2" aria-label="Reproduzir vídeo sobre espresso">
+              <img class="foto-video" src="./assets/video-espresso.png" alt="">
+              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+            </button>
+            <button class="miniatura-video" type="button" data-video="3" aria-label="Reproduzir vídeo sobre uma pausa para o café">
+              <img class="foto-video" src="./assets/video-pausa.png" alt="">
+              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+            </button>
+            <button class="miniatura-video" type="button" data-video="4" aria-label="Reproduzir vídeo sobre sabores em cada xícara">
+              <img class="foto-video" src="./assets/video-sabores.png" alt="">
+              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+            </button>
+            <button class="miniatura-video" type="button" data-video="5" aria-label="Reproduzir vídeo sobre a sua próxima xícara">
+              <img class="foto-video" src="./assets/video-xicara.png" alt="">
+              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+            </button>
+          </div>
+          <img class="embalagem-contato" src="./assets/embalagem.png" alt="">
+        </div>
+      </section>
+
+<dialog id="janelaVideo" aria-label="Vídeo">
+  <form method="dialog">
+    <button class="fechar-video" aria-label="Fechar vídeo">×</button>
+  </form>
+  <video id="reprodutor" controls playsinline preload="metadata"></video>
+  <p id="avisoVideo" role="status" hidden>Vídeo ainda não adicionado</p>
+</dialog>
+
+
+      <section id="contato" class="secao-contato" aria-labelledby="titulo-contato">
+        <div class="contato-conteudo">
+          <div class="contato-texto">
+            <h2 id="titulo-contato">Entre em contato.</h2>
+            <p>Tem dúvidas, sugestões ou deseja conhecer melhor nossos cafés? Será um prazer conversar com você! Preencha o formulário abaixo e nossa equipe retornará em breve.</p>
+          </div>
+          <form id="formulario-contato" class="formulario-contato">
+            <label><span class="so-leitor">Nome</span><input name="nome" placeholder="Nome" autocomplete="name" required></label>
+            <label><span class="so-leitor">E-mail</span><input type="email" name="email" placeholder="E-mail" autocomplete="email" required></label>
+            <label><span class="so-leitor">Telefone ou WhatsApp</span><input type="tel" name="telefone" placeholder="Telefone/WhatsApp" autocomplete="tel" required></label>
+            <label class="campo-selecao">
+              <span class="so-leitor">Tipo de estabelecimento</span>
+              <select name="tipo" required>
+                <option value="" selected disabled>Tipo de estabelecimento</option>
+                <option>Cafeteria</option>
+                <option>Restaurante</option>
+                <option>Empresa</option>
+                <option>Revenda</option>
+                <option>Outro</option>
+              </select>
+              <span class="selecao-indicacao" aria-hidden="true">Tipo de<br>Estabelecimento</span>
+            </label>
+            <label class="largura-total campo-mensagem">
+              <span class="so-leitor">Mensagem</span>
+              <textarea name="mensagem" rows="1" placeholder="Mensagem" required></textarea>
+            </label>
+            <button class="botao-enviar largura-total" type="submit">Enviar mensagem <span aria-hidden="true">→</span></button>
+            <p class="aviso-formulario largura-total" role="status" hidden>
+              Projeto demonstrativo: seus dados não serão salvos. Veja mais projetos no <a href="https://miguelpoquiviqui.github.io/miguel/" target="_blank">meu portfólio</a>
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section class="perguntas" id="perguntas" aria-labelledby="titulo-perguntas">
+        <h2 id="titulo-perguntas">Perguntas Frequentes</h2>
+        <p>Confira as perguntas mais comuns dos nossos consumidores</p>
+        <div class="lista-perguntas">
+          <details><summary><span class="numero-pergunta">1.</span> Quais são os preços dos cafés? <img src="./assets/seta-pergunta.svg" alt=""></summary>
+            <p>Os valores podem variar conforme o café e a quantidade. Entre em contato com a equipe comercial para consultar as condições disponíveis.</p></details>
+          <details><summary><span class="numero-pergunta">2.</span> Onde posso encontrar os cafés Grão Nobre? <img src="./assets/seta-pergunta.svg" alt=""></summary>
+            <p>Fale com a nossa equipe para conhecer os pontos de venda e as opções disponíveis na sua região.</p></details>
+          <details><summary><span class="numero-pergunta">3.</span> Vocês realizam entregas? <img src="./assets/seta-pergunta.svg" alt=""></summary>
+            <p>Consulte a nossa equipe para verificar a disponibilidade de entrega no seu endereço.</p></details>
+          <details><summary><span class="numero-pergunta">4.</span> Como faço para comprar? <img src="./assets/seta-pergunta.svg" alt=""></summary>
+            <p>Envie uma mensagem pelo formulário de contato ou ligue para a central de atendimento.</p></details>
+          <details><summary><span class="numero-pergunta">5.</span> Existe uma quantidade mínima para pedidos? <img src="./assets/seta-pergunta.svg" alt=""></summary>
+            <p>As condições podem variar conforme o tipo de pedido. Nossa equipe pode informar os detalhes.</p></details>
+          <details><summary><span class="numero-pergunta">6.</span> Como posso me tornar um parceiro Grão Nobre? <img src="./assets/seta-pergunta.svg" alt=""></summary>
+            <p>Selecione o tipo de estabelecimento no formulário e conte um pouco sobre o seu negócio.</p></details>
+          <details class="pergunta-extra" hidden><summary><span class="numero-pergunta">7.</span> Como conservar o café? <img src="./assets/seta-pergunta.svg" alt=""></summary>
+            <p>Guarde o café em uma embalagem bem fechada, em local fresco e protegido da luz e da umidade.</p></details>
+          <details class="pergunta-extra" hidden><summary><span class="numero-pergunta">8.</span> Qual é a melhor proporção para café coado? <img src="./assets/seta-pergunta.svg" alt=""></summary>
+            <p>Uma boa referência inicial é usar 10 g de café para cada 100 ml de água. Ajuste a medida conforme o seu paladar.</p></details>
+          <details class="pergunta-extra" hidden><summary><span class="numero-pergunta">9.</span> Posso conhecer as diferentes torras? <img src="./assets/seta-pergunta.svg" alt=""></summary>
+            <p>Sim. Explore a seção de produtos para conhecer os perfis apresentados na nossa seleção.</p></details>
+        </div>
+        <button class="botao-mais" type="button" aria-expanded="false">Veja mais <span aria-hidden="true">→</span></button>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="rodape-conteudo">
+        <div class="marca-rodape"><img src="./assets/marca-rodape.png" alt="Grão Nobre — A força que nos move a cada dia"></div>
+        <h2>Central de Atendimento</h2>
+        <div class="telefones-rodape">
+          <div><span>Comercial</span><a href="tel:+553134567820"><img src="./assets/icone-telefone.svg" alt=""> (31) 3456-7820</a></div>
+          <div><span>SAC</span><a href="tel:+553134567820"><img src="./assets/icone-telefone.svg" alt=""> (31) 3456-7820</a></div>
+        </div>
+        <div class="endereco-rodape">
+          <a href="mailto:contato@graonobre.com.br">
+            <span class="marca-email"><img src="./assets/contorno-email.svg" alt=""><img src="./assets/icone-email.svg" alt=""></span>
+            contato@graonobre.com.br
+          </a>
+          <p><img src="./assets/icone-local.svg" alt=""> Av. dos Cafezais, 850 – Distrito Industrial</p>
+        </div>
+      </div>
+      <div class="creditos">
+        <span>Desenvolvido por<a class="credito-mps" href="https://mpsweb.com.br" target="_blank" rel="noopener noreferrer"><strong>Mps Web</strong></a> e 
+        <a class="credito-miguel" href="https://github.com/miguelpoquivi​qui" target="_blank" rel="noopener noreferrer">Miguel Poquivi​qui</a>.</span>
+      </div>
+    </footer>
+
+    <dialog class="janela-detalhes" id="janela-detalhes" aria-labelledby="titulo-janela">
+      <div class="conteudo-janela">
+        <button class="fechar-janela" type="button" aria-label="Fechar janela">×</button>
+        <img class="imagem-janela" alt="" hidden>
+        <div class="texto-janela">
+          <h2 id="titulo-janela"></h2>
+          <p></p>
+          <button class="botao-principal consultar-cafe" type="button" hidden>
+            Consultar este café <img class="seta" src="./assets/seta-direita.svg" alt="">
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="janela-detalhes janela-video" id="janela-video" aria-label="Reprodutor de vídeo">
+      <div class="conteudo-janela">
+        <video controls playsinline preload="metadata"></video>
+        <button class="fechar-janela" type="button" aria-label="Fechar vídeo">×</button>
+      </div>
+    </dialog>
+
+    <div class="abertura" hidden>
+      <div class="abertura-conteudo">
+        <svg class="xicara-abertura" viewBox="0 0 280 210" aria-hidden="true">
+          <defs>
+            <linearGradient id="cafe-abertura" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e39a59"/>
+              <stop offset="1" stop-color="#a94c24"/>
+            </linearGradient>
+            <clipPath id="corpo-xicara">
+              <path d="M52 83 Q59 166 130 168 Q201 166 208 83 Z"/>
+            </clipPath>
+          </defs>
+          <g class="vapor-abertura" fill="none" stroke="#e8b481" stroke-width="3" stroke-linecap="round">
+            <path d="M105 62 C87 45 119 38 106 17"/>
+            <path d="M131 58 C112 39 148 31 132 6"/>
+            <path d="M155 62 C140 47 169 39 158 20"/>
+          </g>
+          <path d="M202 98 C255 85 258 132 205 140" fill="none" stroke="#f1e8d8" stroke-width="7"/>
+          <path d="M52 83 Q59 166 130 168 Q201 166 208 83 Z" fill="#38231a"/>
+          <g clip-path="url(#corpo-xicara)">
+            <path class="liquido-abertura" d="M45 78 Q72 70 99 78 T153 78 T215 78 L215 170 H45 Z" fill="url(#cafe-abertura)"/>
+          </g>
+          <path d="M52 83 Q59 166 130 168 Q201 166 208 83" fill="none" stroke="#f1e8d8" stroke-width="5" stroke-linecap="round"/>
+          <ellipse cx="130" cy="83" rx="78" ry="18" fill="#392219" stroke="#f1e8d8" stroke-width="5"/>
+          <path d="M42 174 Q130 201 218 174" fill="none" stroke="#f1e8d8" stroke-width="4" stroke-linecap="round"/>
+          <path d="M69 187 Q130 201 191 187" fill="none" stroke="#c66a35" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <p class="marca-abertura">Grão Nobre</p>
+        <div class="progresso-abertura">
+          <div class="barra-progresso" role="progressbar" aria-label="Carregando Grão Nobre" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+          <span class="porcentagem-abertura" aria-hidden="true">0%</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

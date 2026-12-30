@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Histórias, receitas e dicas para descobrir o universo do café. Conheça o blog da Grão Nobre.">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Blog | Grão Nobre</title>
+
+    <link rel="icon" href="../../assets/favicon.png">
+
+    <link rel="stylesheet" href="../../fontes.css">
+    <link rel="stylesheet" href="../../estilos.css">
+    <link rel="stylesheet" href="blog.css">
+</head>
+
+<body class="pagina-blog">
+
+    <!-- =================================================
+       HEADER
+  ================================================== -->
+
+    <header class="cabecalho">
+
+        <div class="cabecalho-conteudo">
+
+            <nav class="navegacao-desktop navegacao-esquerda" aria-label="Navegação principal">
+
+                <a href="../../index.html">Início</a>
+
+                <a href="../Historia/historia.html">Nossa história</a>
+
+                <a href="../Produtos/produtos.html">Produtos</a>
+
+            </nav>
+
+            <a class="marca-cabecalho" href="../../index.html" aria-label="Grão Nobre, início">
+
+                <img src="../../assets/marca-cabecalho.png" alt="Grão Nobre">
+
+            </a>
+
+            <nav class="navegacao-desktop navegacao-direita" aria-label="Navegação complementar">
+
+                <a href="blog.html" class="atual" aria-current="page">Blog</a>
+
+                <a href="../Faq/faq.html">FAQ</a>
+
+                <a href="../Contato/contato.html">Contato</a>
+
+            </nav>
+
+            <button class="alternar-menu" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="menu-celular">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <nav id="menu-celular" class="navegacao-celular" aria-label="Navegação no celular" hidden>
+
+            <a href="../../index.html">Início</a>
+
+            <a href="../Historia/historia.html">Nossa história</a>
+
+            <a href="../Produtos/produtos.html">Produtos</a>
+
+            <a href="blog.html" class="atual" aria-current="page">Blog</a>
+
+            <a href="../Faq/faq.html">FAQ</a>
+
+            <a href="../Contato/contato.html">Contato</a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =================================================
+         SECTION 1 — ABERTURA
+    ================================================== -->
+
+        <section class="blog-abertura">
+
+            <div class="abertura-conteudo">
+
+                <span class="texto-sobretitulo">
+                    GRÃO NOBRE · NOSSO UNIVERSO
+                </span>
+
+                <h1>
+                    Histórias, receitas
+                    <span>e dicas de café.</span>
+                </h1>
+
+                <p>
+                    Cada xícara tem uma história para contar.
+                    Explore sabores, descubra curiosidades e
+                    encontre novas maneiras de apreciar o seu café.
+                </p>
+
+                <a href="#reportagens" class="link-colecao">
+                    Descubra nossas histórias
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+
+            <div class="abertura-visual">
+
+                <div class="abertura-circulo">
+
+                    <img src="../../assets/xicara.png" alt="Café preparado em uma xícara">
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- DIVISOR ORGÂNICO -->
+
+        <div class="divisor-blog" aria-hidden="true">
+
+            <svg viewBox="0 0 1484 133" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+
+                <path
+                    d="M22.5674 102.5C22.5674 102.5 86.0674 30 133.067 30C180.067 30 179.567 102.5 238.567 102.5C297.567 102.5 307.567 30 354.567 30C401.567 30 397.067 102.5 451.067 102.5C505.067 102.5 518.567 30 569.067 30C619.567 30 603.567 102.5 662.567 102.5C721.567 102.5 718.567 30 762.567 30C806.567 30 797.067 102.5 851.067 102.5C905.067 102.5 871.567 30 922.067 30C972.567 30 930.067 102.5 994.567 102.5C1059.07 102.5 1041.57 30 1112.07 30C1182.57 30 1117.07 102.5 1174.57 102.5C1232.07 102.5 1226.07 30 1280.07 30C1334.07 30 1302.07 102.5 1363.07 102.5C1424.07 102.5 1456.57 30 1456.57 30"
+                    stroke="#F1E8D8" stroke-width="60" />
+
+            </svg>
+
+        </div>
+
+
+        <!-- =================================================
+         SECTION 2 — REPORTAGENS
+    ================================================== -->
+
+        <section class="reportagens" id="reportagens">
+
+            <div class="reportagens-conteudo">
+
+                <div class="reportagens-introducao">
+
+                    <span class="texto-sobretitulo">
+                        NOSSO CONTEÚDO
+                    </span>
+
+                    <h2>
+                        Histórias que despertam
+                        <span>novos sabores.</span>
+                    </h2>
+
+                    <p>
+                        Confira os melhores conteúdos do nosso blog.
+                        Conhecimento, inspiração e tudo o que envolve
+                        o universo do café.
+                    </p>
+
+                </div>
+
+
+                <!-- FILTROS -->
+
+                <div class="filtros-blog" aria-label="Filtrar reportagens">
+
+                    <button class="filtro-blog ativo" type="button" data-filtro="todos" aria-pressed="true">
+                        Todos
+                    </button>
+
+                    <button class="filtro-blog" type="button" data-filtro="curiosidades" aria-pressed="false">
+                        Curiosidades
+                    </button>
+
+                    <button class="filtro-blog" type="button" data-filtro="preparo" aria-pressed="false">
+                        Preparo
+                    </button>
+
+                    <button class="filtro-blog" type="button" data-filtro="receitas" aria-pressed="false">
+                        Receitas
+                    </button>
+
+                    <button class="filtro-blog" type="button" data-filtro="universo" aria-pressed="false">
+                        Universo do café
+                    </button>
+
+                </div>
+
+
+                <!-- GRADE DE REPORTAGENS -->
+
+                <div class="grade-reportagens">
+
+
+                    <!-- REPORTAGEM 01 -->
+
+                    <article class="card-reportagem" data-categoria="curiosidades">
+
+                        <div class="reportagem-imagem">
+
+                            <!-- FOTO 01: DIFERENTES TIPOS DE CAFÉ -->
+
+                            <img src="../../assets/artigo-metodos.png" alt="Diferentes preparações de café"
+                                loading="lazy">
+
+                            <span class="reportagem-categoria">
+                                CURIOSIDADES
+                            </span>
+
+                        </div>
+
+                        <div class="reportagem-conteudo">
+
+                            <span class="reportagem-numero">
+                                01 · DESCUBRA
+                            </span>
+
+                            <h3>Qual café combina com você?</h3>
+
+                            <p>
+                                Descubra diferentes perfis de café e encontre
+                                aquele que combina com seu paladar e sua rotina.
+                            </p>
+
+                            <button class="reportagem-abrir" type="button" data-artigo="0">
+                                Ler reportagem
+                                <span aria-hidden="true">↗</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- REPORTAGEM 02 -->
+
+                    <article class="card-reportagem" data-categoria="preparo">
+
+                        <div class="reportagem-imagem">
+
+                            <!-- FOTO 02: CAFÉ SENDO PREPARADO -->
+
+                            <img src="../../assets/artigo-preparo.png"
+                                alt="Café sendo preparado em um método de filtragem" loading="lazy">
+
+                            <span class="reportagem-categoria">
+                                PREPARO
+                            </span>
+
+                        </div>
+
+                        <div class="reportagem-conteudo">
+
+                            <span class="reportagem-numero">
+                                02 · APRENDA
+                            </span>
+
+                            <h3>Você sabe como preparar um café perfeito?</h3>
+
+                            <p>
+                                Pequenos cuidados fazem toda a diferença
+                                na hora de preparar uma boa xícara.
+                            </p>
+
+                            <button class="reportagem-abrir" type="button" data-artigo="1">
+                                Ler reportagem
+                                <span aria-hidden="true">↗</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- REPORTAGEM 03 -->
+
+                    <article class="card-reportagem" data-categoria="universo">
+
+                        <div class="reportagem-imagem">
+
+                            <!-- FOTO 03: MÉTODOS DE PREPARO -->
+
+                            <img src="../../assets/artigo-perfil.png" alt="Diferentes métodos de preparo de café"
+                                loading="lazy">
+
+                            <span class="reportagem-categoria">
+                                UNIVERSO DO CAFÉ
+                            </span>
+
+                        </div>
+
+                        <div class="reportagem-conteudo">
+
+                            <span class="reportagem-numero">
+                                03 · EXPLORE
+                            </span>
+
+                            <h3>Já experimentou diferentes formas de apreciar o café?</h3>
+
+                            <p>
+                                Conheça métodos de preparo e descubra
+                                novas experiências em cada xícara.
+                            </p>
+
+                            <button class="reportagem-abrir" type="button" data-artigo="2">
+                                Ler reportagem
+                                <span aria-hidden="true">↗</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- REPORTAGEM 04 -->
+
+                    <article class="card-reportagem" data-categoria="curiosidades">
+
+                        <div class="reportagem-imagem">
+
+                            <!-- FOTO 04: GRÃOS DE CAFÉ -->
+
+                            <img src="../../assets/video-cafe-passado.png" alt="Grãos de café selecionados" loading="lazy">
+
+                            <span class="reportagem-categoria">
+                                CURIOSIDADES
+                            </span>
+
+                        </div>
+
+                        <div class="reportagem-conteudo">
+
+                            <span class="reportagem-numero">
+                                04 · CONHEÇA
+                            </span>
+
+                            <h3>Da origem à xícara: a jornada do café</h3>
+
+                            <p>
+                                Conheça as etapas que transformam um pequeno
+                                grão em uma experiência cheia de sabor.
+                            </p>
+
+                            <button class="reportagem-abrir" type="button" data-artigo="3">
+                                Ler reportagem
+                                <span aria-hidden="true">↗</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- REPORTAGEM 05 -->
+
+                    <article class="card-reportagem" data-categoria="receitas">
+
+                        <div class="reportagem-imagem">
+
+                            <!-- FOTO 05: RECEITA COM CAFÉ -->
+
+                            <img src="../../assets/video-xicara.png" alt="Bebida preparada com café"
+                                loading="lazy">
+
+                            <span class="reportagem-categoria">
+                                RECEITAS
+                            </span>
+
+                        </div>
+
+                        <div class="reportagem-conteudo">
+
+                            <span class="reportagem-numero">
+                                05 · EXPERIMENTE
+                            </span>
+
+                            <h3>Receitas para transformar sua pausa</h3>
+
+                            <p>
+                                Ideias deliciosas para sair do tradicional
+                                e aproveitar o café de novas maneiras.
+                            </p>
+
+                            <button class="reportagem-abrir" type="button" data-artigo="4">
+                                Ler reportagem
+                                <span aria-hidden="true">↗</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- REPORTAGEM 06 -->
+
+                    <article class="card-reportagem" data-categoria="preparo">
+
+                        <div class="reportagem-imagem">
+
+                            <!-- FOTO 06: ARMAZENAMENTO DE CAFÉ -->
+
+                            <img src="../../assets/video-aroma.png"
+                                alt="Grãos de café armazenados em recipiente" loading="lazy">
+
+                            <span class="reportagem-categoria">
+                                PREPARO
+                            </span>
+
+                        </div>
+
+                        <div class="reportagem-conteudo">
+
+                            <span class="reportagem-numero">
+                                06 · DICAS
+                            </span>
+
+                            <h3>Como conservar seu café por mais tempo?</h3>
+
+                            <p>
+                                Aprenda a armazenar corretamente seu café
+                                e preservar seus aromas e características.
+                            </p>
+
+                            <button class="reportagem-abrir" type="button" data-artigo="5">
+                                Ler reportagem
+                                <span aria-hidden="true">↗</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="reportagens-rodape">
+                    UM UNIVERSO DE DESCOBERTAS EM CADA XÍCARA.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+         SECTION 4 — CONVITE
+    ================================================== -->
+
+        <section class="blog-convite">
+
+            <div class="convite-conteudo">
+
+                <span class="texto-sobretitulo">
+                    CONTINUE DESCOBRINDO
+                </span>
+
+                <h2>
+                    Sua próxima
+                    <span>descoberta começa aqui.</span>
+                </h2>
+
+                <p>
+                    Explore nossos cafés, encontre seu sabor favorito
+                    e transforme cada pausa em um momento especial.
+                    A Grão Nobre tem uma experiência esperando por você.
+                </p>
+
+                <div class="convite-acoes">
+
+                    <a href="../Produtos/produtos.html" class="link-colecao">
+                        Conheça nossos produtos
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <span>Um bom café sempre tem uma história.</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="convite-visual">
+
+                <div class="convite-imagem">
+
+                    <!-- INSIRA AQUI UMA FOTO DA LINHA DE CAFÉS -->
+
+                    <img src="../../assets/todos.png" alt="Seleção de cafés Grão Nobre" loading="lazy">
+
+                </div>
+
+                <span class="convite-legenda">
+                    GRÃO NOBRE · O SABOR DE CADA DIA.
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =================================================
+       MODAL DAS REPORTAGENS
+  ================================================== -->
+
+    <div class="modal-blog" id="modal-blog" aria-hidden="true" hidden>
+
+        <div class="modal-fundo" data-fechar-modal></div>
+
+        <article class="modal-conteudo" role="dialog" aria-modal="true" aria-labelledby="modal-titulo"
+            aria-describedby="modal-texto" tabindex="-1">
+
+            <button class="modal-fechar" type="button" aria-label="Fechar reportagem" data-fechar-modal>
+                ×
+            </button>
+
+            <div class="modal-imagem">
+
+                <img id="modal-imagem" src="" alt="">
+
+                <span id="modal-categoria"></span>
+
+            </div>
+
+            <div class="modal-texto-conteudo">
+
+                <span class="modal-identificacao" id="modal-identificacao">
+                    GRÃO NOBRE · REPORTAGEM
+                </span>
+
+                <h2 id="modal-titulo"></h2>
+
+                <div class="modal-divisor"></div>
+
+                <div id="modal-texto"></div>
+
+                <a href="../Produtos/produtos.html" class="modal-link">
+                    Conheça nossos cafés
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- =================================================
+       FOOTER
+  ================================================== -->
+
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <div class="marca-rodape">
+
+                <img src="../../assets/marca-rodape.png" alt="Grão Nobre — A força que nos move a cada dia">
+
+            </div>
+
+            <h2>Central de Atendimento</h2>
+
+            <div class="telefones-rodape">
+
+                <div>
+
+                    <span>Comercial</span>
+
+                    <a href="tel:+553134567820">
+                        <img src="../../assets/icone-telefone.svg" alt="">
+                        (31) 3456-7820
+                    </a>
+
+                </div>
+
+                <div>
+
+                    <span>SAC</span>
+
+                    <a href="tel:+553134567820">
+                        <img src="../../assets/icone-telefone.svg" alt="">
+                        (31) 3456-7820
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="endereco-rodape">
+
+                <a href="mailto:contato@graonobre.com.br">
+
+                    <span class="marca-email">
+
+                        <img src="../../assets/contorno-email.svg" alt="">
+
+                        <img src="../../assets/icone-email.svg" alt="">
+
+                    </span>
+
+                    contato@graonobre.com.br
+
+                </a>
+
+                <p>
+
+                    <img src="../../assets/icone-local.svg" alt="">
+
+                    Av. dos Cafezais, 850 – Distrito Industrial
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="creditos">
+
+            <span>© 2026 Grão Nobre. Todos os direitos reservados.</span>
+
+            <span>
+                Desenvolvido por
+                <a class="credito-mps" href="https://mpsweb.com.br" target="_blank" rel="noopener noreferrer">
+                    <strong>Mps Web</strong>
+                </a>
+                e
+                <a class="credito-miguel" href="https://github.com/miguelpoquiviqui" target="_blank"
+                    rel="noopener noreferrer">
+                    Miguel Poquiviqui
+                </a>.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="blog.js"></script>
+
+</body>
+
+</html>

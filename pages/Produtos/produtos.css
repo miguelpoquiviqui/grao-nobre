@@ -1,0 +1,1180 @@
+
+/* =====================================================
+   TIPOGRAFIA — PÁGINA DE PRODUTOS
+===================================================== */
+
+.pagina-produtos {
+  font-family: "Montserrat", Arial, sans-serif;
+  color: var(--marrom);
+}
+
+.pagina-produtos h1,
+.pagina-produtos h2,
+.pagina-produtos h3,
+.pagina-produtos h4,
+.pagina-produtos .titulo-secao,
+.pagina-produtos .titulo-produto {
+  font-family: var(--fonte-titulos);
+  font-weight: 400;
+}
+
+.pagina-produtos p,
+.pagina-produtos a,
+.pagina-produtos button,
+.pagina-produtos input,
+.pagina-produtos select,
+.pagina-produtos label {
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.pagina-produtos {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: var(--papel);
+  color: var(--marrom);
+}
+
+.pagina-produtos *,
+.pagina-produtos *::before,
+.pagina-produtos *::after {
+  box-sizing: border-box;
+}
+
+.pagina-produtos img {
+  display: block;
+  max-width: 100%;
+}
+
+.pagina-produtos a {
+  color: inherit;
+}
+
+.pagina-produtos button {
+  font-family: inherit;
+}
+
+.pagina-produtos h1,
+.pagina-produtos h2,
+.pagina-produtos h3,
+.pagina-produtos p {
+  margin-top: 0;
+}
+
+
+/* =====================================================
+   ELEMENTOS COMPARTILHADOS
+===================================================== */
+
+.pagina-produtos .texto-sobretitulo {
+  display: block;
+  color: var(--marrom);
+  font-size: clamp(9px, .68vw, 11px);
+  font-weight: 800;
+  letter-spacing: .19em;
+  line-height: 1.5;
+}
+
+.pagina-produtos .link-colecao {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  width: fit-content;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(11px, .9vw, 14px);
+  font-weight: 400;
+  text-decoration: none;
+  transition: color .25s ease;
+}
+
+.pagina-produtos .filtro-produto:focus-visible {
+  outline: 3px solid var(--laranja);
+  outline-offset: 4px;
+}
+
+
+/* =====================================================
+   CABEÇALHO — AJUSTES DA PÁGINA
+===================================================== */
+
+.pagina-produtos .cabecalho {
+  color: var(--marrom);
+}
+
+.pagina-produtos .cabecalho.com-fundo,
+.pagina-produtos .cabecalho.menu-aberto {
+  background: var(--creme);
+}
+
+.pagina-produtos .alternar-menu span {
+  background: var(--marrom);
+}
+
+/* HEADER — LINK ATIVO */
+
+.pagina-produtos .navegacao-desktop a.atual {
+  color: var(--marrom);
+}
+
+.pagina-produtos .navegacao-desktop a.atual::after {
+  transform: scaleX(1);
+}
+
+.pagina-produtos .navegacao-desktop a:hover {
+  color: var(--marrom);
+}
+
+/* MENU MOBILE */
+
+.pagina-produtos .navegacao-celular a.atual {
+  color: var(--marrom);
+}
+
+/* =====================================================
+   SECTION 1 — ABERTURA
+===================================================== */
+
+.pagina-produtos .produtos-abertura {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: clamp(30px, 6vw, 86px);
+  min-height: clamp(540px, 52vw, 750px);
+  padding: calc(var(--altura-cabecalho) + clamp(35px, 4vw, 58px)) 8% clamp(100px, 11vw, 155px);
+  background: var(--papel);
+  overflow: hidden;
+}
+
+.pagina-produtos .abertura-conteudo {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 620px;
+}
+
+.pagina-produtos .abertura-conteudo .texto-sobretitulo {
+  margin-bottom: clamp(17px, 2vw, 28px);
+}
+
+.pagina-produtos .abertura-conteudo h1 {
+  margin: 0;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(40px, 5.3vw, 76px);
+  font-weight: 400;
+  line-height: 1.13;
+  letter-spacing: -.045em;
+}
+
+.pagina-produtos .abertura-conteudo h1 span {
+  display: block;
+  margin-top: 5px;
+  color: var(--marrom);
+}
+
+.pagina-produtos .abertura-conteudo > p {
+  max-width: 440px;
+  margin: clamp(19px, 2.1vw, 30px) 0 clamp(22px, 2.5vw, 36px);
+  color: #8a796e;
+  font-size: clamp(11px, .95vw, 14px);
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+.pagina-produtos .abertura-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  width: 100%;
+  aspect-ratio: 1 / .88;
+}
+
+.pagina-produtos .abertura-circulo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* =====================================================
+   SECTION 2 — CATÁLOGO
+===================================================== */
+
+.pagina-produtos .catalogo-produtos {
+  padding: clamp(55px, 7vw, 100px) 0 clamp(100px, 11vw, 158px);
+  background: var(--papel);
+}
+
+.pagina-produtos .catalogo-conteudo {
+  width: min(82%, 1180px);
+  margin: 0 auto;
+}
+
+.pagina-produtos .catalogo-introducao {
+  max-width: 580px;
+  margin-bottom: clamp(25px, 3vw, 43px);
+}
+
+.pagina-produtos .catalogo-introducao .texto-sobretitulo {
+  margin-bottom: 12px;
+}
+
+.pagina-produtos .catalogo-introducao h2,
+.pagina-produtos .guia-introducao h2 {
+  margin-bottom: 13px;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(31px, 3.35vw, 48px);
+  font-weight: 400;
+  line-height: 1.17;
+  letter-spacing: -.035em;
+}
+
+.pagina-produtos .catalogo-introducao h2 span,
+.pagina-produtos .guia-introducao h2 span {
+  color: var(--marrom);
+}
+
+.pagina-produtos .catalogo-introducao > p,
+.pagina-produtos .guia-introducao > p {
+  max-width: 480px;
+  margin-bottom: 0;
+  color: #92837a;
+  font-size: clamp(10px, .83vw, 12px);
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+
+/* FILTROS */
+
+.pagina-produtos .filtros-produtos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: clamp(20px, 2vw, 29px);
+}
+
+.pagina-produtos .filtro-produto {
+  min-height: 30px;
+  padding: 6px 16px;
+  border: 1px solid #e3d9cf;
+  border-radius: 30px;
+  background: transparent;
+  color: var(--marrom);
+  font-size: clamp(9px, .68vw, 10px);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.pagina-produtos .filtro-produto:hover,
+.pagina-produtos .filtro-produto.ativo {
+  border-color: var(--marrom);
+  background: var(--marrom);
+  color: var(--creme);
+}
+
+
+/* GRADE DE PRODUTOS */
+
+.pagina-produtos .grade-produtos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 1.6vw, 23px);
+  align-items: stretch;
+}
+
+.pagina-produtos .card-produto {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid #e9e3dc;
+  border-radius: clamp(13px, 1.2vw, 18px);
+  background: var(--papel);
+  overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.pagina-produtos .card-produto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px #2417130c;
+}
+
+.pagina-produtos .card-produto[hidden] {
+  display: none !important;
+}
+
+
+/* IMAGENS DOS PRODUTOS */
+
+.pagina-produtos .produto-imagem {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  padding: 16px;
+  background: #e9ddcd;
+  overflow: hidden;
+}
+
+.pagina-produtos .produto-imagem::before {
+  position: absolute;
+  content: "";
+  width: 66%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #f5ede2;
+}
+
+.pagina-produtos .produto-imagem img {
+  position: relative;
+  z-index: 1;
+  width: 88%;
+  height: 88%;
+  object-fit: contain;
+  transition: transform .35s ease;
+}
+
+.pagina-produtos .card-produto:hover .produto-imagem img {
+  transform: scale(1.045);
+}
+
+.pagina-produtos .produto-etiqueta {
+  position: absolute;
+  z-index: 2;
+  top: 14px;
+  left: 15px;
+  color: var(--marrom);
+  font-size: clamp(7px, .58vw, 9px);
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+
+/* CONTEÚDO DOS CARDS */
+
+.pagina-produtos .produto-conteudo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(13px, 1.3vw, 19px);
+}
+
+.pagina-produtos .produto-identificacao {
+  display: block;
+  margin-bottom: 8px;
+  color: #9b8b7f;
+  font-size: clamp(7px, .57vw, 9px);
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+
+.pagina-produtos .produto-conteudo h3 {
+  margin-bottom: 7px;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(19px, 1.7vw, 24px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.pagina-produtos .produto-conteudo > p {
+  min-height: 43px;
+  margin-bottom: 15px;
+  color: #94857a;
+  font-size: clamp(9px, .68vw, 10px);
+  line-height: 1.7;
+}
+
+
+/* INFORMAÇÕES */
+
+.pagina-produtos .produto-caracteristicas {
+  display: grid;
+  grid-template-columns: 1fr .8fr;
+  gap: 12px 15px;
+  padding: 13px 0;
+  border-top: 1px solid #eee9e4;
+  border-bottom: 1px solid #eee9e4;
+}
+
+.pagina-produtos .produto-caracteristicas div {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.pagina-produtos .produto-caracteristicas small {
+  color: #a49488;
+  font-size: clamp(7px, .55vw, 8px);
+  font-weight: 500;
+}
+
+.pagina-produtos .produto-caracteristicas strong {
+  color: var(--marrom);
+  font-size: clamp(8px, .67vw, 10px);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.pagina-produtos .catalogo-observacao {
+  margin: 17px 0 0;
+  color: #aa9b90;
+  font-size: clamp(8px, .6vw, 9px);
+  text-align: center;
+}
+
+
+/* =====================================================
+   SECTION 3 — GUIA DE TORRA
+===================================================== */
+
+.pagina-produtos .guia-torra {
+  padding: clamp(60px, 7vw, 100px) 0 clamp(90px, 10vw, 144px);
+  background: var(--papel);
+}
+
+.pagina-produtos .guia-conteudo {
+  width: min(82%, 1180px);
+  margin: 0 auto;
+}
+
+.pagina-produtos .guia-introducao {
+  max-width: 600px;
+  margin-bottom: clamp(35px, 4vw, 58px);
+}
+
+.pagina-produtos .guia-introducao .texto-sobretitulo {
+  margin-bottom: 12px;
+}
+
+.pagina-produtos .grade-torras {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(13px, 1.7vw, 24px);
+  align-items: stretch;
+}
+
+.pagina-produtos .card-torra {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: clamp(235px, 18vw, 260px);
+  padding: clamp(20px, 2.2vw, 32px);
+  border: 1px solid transparent;
+  border-radius: clamp(15px, 1.3vw, 19px);
+  background: transparent;
+  transition: border-color .25s ease, background .25s ease;
+}
+
+.pagina-produtos .card-torra:hover,
+.pagina-produtos .card-torra.torra-destaque {
+  border-color: #c9c0b8;
+  background: #ffffff;
+}
+
+.pagina-produtos .torra-identificacao {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: clamp(20px, 2vw, 29px);
+}
+
+.pagina-produtos .torra-identificacao > span:last-child {
+  color: #aa998c;
+  font-size: clamp(8px, .58vw, 9px);
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+
+.pagina-produtos .torra-ponto {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border-radius: 50%;
+}
+
+.pagina-produtos .torra-clara {
+  background: #c9b887;
+}
+
+.pagina-produtos .torra-media {
+  background: #b9794f;
+}
+
+.pagina-produtos .torra-escura {
+  background: #654035;
+}
+
+.pagina-produtos .card-torra h3 {
+  margin-bottom: 11px;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(20px, 1.7vw, 25px);
+  font-weight: 400;
+}
+
+.pagina-produtos .card-torra > p {
+  min-height: 48px;
+  margin-bottom: 22px;
+  color: #97877b;
+  font-size: clamp(9px, .68vw, 10px);
+  line-height: 1.8;
+}
+
+.pagina-produtos .torra-detalhes {
+  display: grid;
+  gap: 14px;
+  margin-top: auto;
+}
+
+.pagina-produtos .torra-detalhes div {
+  display: grid;
+  gap: 5px;
+}
+
+.pagina-produtos .torra-detalhes small {
+  color: #a99a8f;
+  font-size: clamp(7px, .56vw, 8px);
+  font-weight: 500;
+}
+
+.pagina-produtos .torra-detalhes strong {
+  color: var(--marrom);
+  font-size: clamp(9px, .68vw, 10px);
+  font-weight: 700;
+}
+
+
+/* =====================================================
+   SECTION 4 — CONVITE COMERCIAL
+===================================================== */
+
+.pagina-produtos .convite-comercial {
+  display: grid;
+  grid-template-columns: 1fr .85fr;
+  align-items: center;
+  gap: clamp(30px, 6vw, 86px);
+  width: min(84%, 1210px);
+  margin: clamp(30px, 5vw, 72px) auto clamp(85px, 10vw, 144px);
+  padding: clamp(25px, 3.5vw, 50px);
+  border-radius: clamp(20px, 2.1vw, 30px);
+  background: var(--creme);
+}
+
+.pagina-produtos .convite-conteudo {
+  max-width: 560px;
+}
+
+.pagina-produtos .convite-conteudo .texto-sobretitulo {
+  margin-bottom: 13px;
+}
+
+.pagina-produtos .convite-conteudo h2 {
+  margin-bottom: 16px;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(30px, 3.3vw, 47px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.pagina-produtos .convite-conteudo h2 span {
+  display: block;
+}
+
+.pagina-produtos .convite-conteudo > p {
+  max-width: 460px;
+  margin-bottom: clamp(18px, 2vw, 29px);
+  color: #8c796d;
+  font-size: clamp(10px, .8vw, 12px);
+  line-height: 1.85;
+}
+
+.pagina-produtos .convite-acoes {
+  display: grid;
+  justify-items: start;
+  gap: 13px;
+}
+
+.pagina-produtos .convite-acoes > span {
+  color: #a18e81;
+  font-size: clamp(8px, .62vw, 9px);
+}
+
+
+/* IMAGEM DO CONVITE */
+
+.pagina-produtos .convite-visual {
+  display: grid;
+  justify-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.pagina-produtos .convite-imagem {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.2 / 1;
+  border-radius: 50%;
+  background: #e5d4c0;
+  overflow: hidden;
+}
+
+.pagina-produtos .convite-imagem img {
+  position: center;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pagina-produtos .convite-legenda {
+  color: #a18e81;
+  font-size: clamp(7px, .58vw, 9px);
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-align: center;
+}
+
+
+/* =====================================================
+   RODAPÉ — AJUSTES DA PÁGINA
+===================================================== */
+
+.pagina-produtos .rodape {
+  background: var(--papel);
+  color: var(--marrom);
+}
+
+.pagina-produtos .credito-mps {
+  color: var(--marrom);
+}
+
+.pagina-produtos .credito-mps:hover {
+  color: cadetblue;
+}
+
+.pagina-produtos .credito-miguel {
+  color: var(--marrom);
+}
+
+.pagina-produtos .credito-miguel:hover {
+  color: #7c3aed;
+}
+
+
+/* =====================================================
+   RESPONSIVIDADE — TABLETS
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .pagina-produtos .produtos-abertura {
+    padding-right: 6%;
+    padding-left: 6%;
+    gap: 35px;
+  }
+
+  .pagina-produtos .abertura-conteudo h1 {
+    font-size: clamp(39px, 5.6vw, 58px);
+  }
+
+  .pagina-produtos .catalogo-conteudo,
+  .pagina-produtos .guia-conteudo {
+    width: 86%;
+  }
+
+  .pagina-produtos .convite-comercial {
+    width: 88%;
+    gap: 30px;
+  }
+
+}
+
+
+/* =====================================================
+   RESPONSIVIDADE — TABLETS PEQUENOS
+===================================================== */
+
+@media (max-width: 760px) {
+
+  .pagina-produtos .produtos-abertura {
+    min-height: 540px;
+    grid-template-columns: 1fr .8fr;
+    gap: 20px;
+  }
+
+  .pagina-produtos .abertura-conteudo h1 {
+    font-size: clamp(34px, 6vw, 45px);
+  }
+
+  .pagina-produtos .abertura-circulo {
+    width: 90%;
+  }
+
+  .pagina-produtos .grade-produtos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pagina-produtos .produto-conteudo h3 {
+    font-size: 22px;
+  }
+
+  .pagina-produtos .grade-torras {
+    gap: 8px;
+  }
+
+  .pagina-produtos .card-torra {
+    padding: 17px;
+  }
+
+  .pagina-produtos .convite-comercial {
+    grid-template-columns: 1fr .75fr;
+    padding: 25px;
+  }
+
+}
+
+
+/* =====================================================
+   RESPONSIVIDADE — CELULARES
+===================================================== */
+
+@media (max-width: 680px) {
+
+  /* CABEÇALHO */
+
+  .pagina-produtos .cabecalho {
+    background: var(--papel);
+  }
+
+  .pagina-produtos .cabecalho-conteudo {
+    width: 100%;
+    height: var(--altura-cabecalho);
+    display: flex;
+    justify-content: center;
+  }
+
+  .pagina-produtos .marca-cabecalho {
+    width: 150px;
+  }
+
+  .pagina-produtos .navegacao-desktop {
+    display: none;
+  }
+
+  .pagina-produtos .alternar-menu {
+    position: absolute;
+    right: 18px;
+    display: grid;
+    gap: 5px;
+    width: 42px;
+    height: 42px;
+    padding: 10px;
+    border: 0;
+    background: transparent;
+  }
+
+  .pagina-produtos .alternar-menu span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    border-radius: 3px;
+    background: var(--marrom);
+    transition: transform .25s ease, opacity .25s ease;
+  }
+
+  .pagina-produtos .cabecalho.menu-aberto .alternar-menu span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .pagina-produtos .cabecalho.menu-aberto .alternar-menu span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .pagina-produtos .cabecalho.menu-aberto .alternar-menu span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .pagina-produtos .cabecalho .navegacao-celular:not([hidden]) {
+    display: grid;
+    padding: 4px 22px 18px;
+    gap: 0;
+    background: var(--creme);
+  }
+
+  .pagina-produtos .navegacao-celular a {
+    padding: 12px 0;
+    border-bottom: 1px solid #d4c8b8;
+    color: var(--marrom);
+    font-size: 14px;
+  }
+
+
+
+  /* ABERTURA */
+
+  .pagina-produtos .produtos-abertura {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    min-height: auto;
+    padding: calc(var(--altura-cabecalho) + 45px) 7% 95px;
+  }
+
+  .pagina-produtos .abertura-conteudo {
+    max-width: 100%;
+  }
+
+  .pagina-produtos .abertura-conteudo .texto-sobretitulo {
+    margin-bottom: 17px;
+  }
+
+  .pagina-produtos .abertura-conteudo h1 {
+    font-size: clamp(38px, 9.2vw, 54px);
+    line-height: 1.12;
+  }
+
+  .pagina-produtos .abertura-conteudo > p {
+    max-width: 440px;
+    font-size: 11px;
+  }
+
+  .pagina-produtos .abertura-visual {
+    width: min(100%, 380px);
+    margin: 0 auto;
+    aspect-ratio: 1 / .78;
+  }
+
+  .pagina-produtos .abertura-circulo {
+    width: 72%;
+  }
+
+  .pagina-produtos .abertura-selo {
+    width: 105px;
+  }
+
+  .pagina-produtos .abertura-rodape {
+    right: 7%;
+    bottom: 30px;
+    left: 7%;
+    font-size: 7px;
+  }
+
+
+  /* CATÁLOGO */
+
+  .pagina-produtos .catalogo-produtos {
+    padding: 55px 0 85px;
+  }
+
+  .pagina-produtos .catalogo-conteudo,
+  .pagina-produtos .guia-conteudo {
+    width: 88%;
+  }
+
+  .pagina-produtos .catalogo-introducao h2,
+  .pagina-produtos .guia-introducao h2 {
+    font-size: clamp(30px, 8vw, 42px);
+  }
+
+  .pagina-produtos .catalogo-introducao > p,
+  .pagina-produtos .guia-introducao > p {
+    font-size: 10px;
+  }
+
+  .pagina-produtos .filtros-produtos {
+    gap: 7px;
+  }
+
+  .pagina-produtos .filtro-produto {
+    min-height: 29px;
+    padding: 6px 12px;
+    font-size: 9px;
+  }
+
+  .pagina-produtos .grade-produtos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .pagina-produtos .produto-imagem {
+    padding: 8px;
+  }
+
+  .pagina-produtos .produto-etiqueta {
+    top: 9px;
+    left: 9px;
+    font-size: 7px;
+  }
+
+  .pagina-produtos .produto-conteudo {
+    padding: 12px 10px;
+  }
+
+  .pagina-produtos .produto-identificacao {
+    font-size: 7px;
+  }
+
+  .pagina-produtos .produto-conteudo h3 {
+    font-size: clamp(17px, 4.5vw, 21px);
+  }
+
+  .pagina-produtos .produto-conteudo > p {
+    min-height: 65px;
+    font-size: 9px;
+  }
+
+  .pagina-produtos .produto-caracteristicas {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 11px 0;
+  }
+
+  .pagina-produtos .produto-caracteristicas small {
+    font-size: 8px;
+  }
+
+  .pagina-produtos .produto-caracteristicas strong {
+    font-size: 9px;
+  }
+
+
+
+  /* GUIA DE TORRA */
+
+  .pagina-produtos .guia-torra {
+    padding: 65px 0 75px;
+  }
+
+  .pagina-produtos .grade-torras {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .pagina-produtos .card-torra {
+    min-height: 0;
+    padding: 23px;
+  }
+
+  .pagina-produtos .torra-identificacao {
+    margin-bottom: 20px;
+  }
+
+  .pagina-produtos .card-torra h3 {
+    font-size: 23px;
+  }
+
+  .pagina-produtos .card-torra > p {
+    min-height: 0;
+    margin-bottom: 20px;
+    font-size: 10px;
+  }
+
+  .pagina-produtos .torra-detalhes {
+    gap: 12px;
+  }
+
+  .pagina-produtos .torra-detalhes small {
+    font-size: 8px;
+  }
+
+  .pagina-produtos .torra-detalhes strong {
+    font-size: 10px;
+  }
+
+  /* CONVITE */
+
+  .pagina-produtos .convite-comercial {
+    grid-template-columns: 1fr;
+    width: 90%;
+    gap: 30px;
+    margin: -5px auto 75px;
+    padding: 28px 23px;
+    border-radius: 22px;
+  }
+
+  .pagina-produtos .convite-conteudo h2 {
+    font-size: clamp(30px, 7.8vw, 42px);
+  }
+
+  .pagina-produtos .convite-conteudo > p {
+    font-size: 10px;
+  }
+
+  .pagina-produtos .convite-imagem {
+    width: min(100%, 330px);
+    margin: 0 auto;
+  }
+
+  .pagina-produtos .convite-legenda {
+    font-size: 7px;
+  }
+
+
+  /* RODAPÉ */
+
+  .pagina-produtos .marca-rodape {
+    width: min(85%, 400px);
+  }
+
+  .pagina-produtos .telefones-rodape {
+    gap: 30px;
+  }
+
+  .pagina-produtos .telefones-rodape span {
+    font-size: 14px;
+  }
+
+  .pagina-produtos .telefones-rodape a,
+  .pagina-produtos .endereco-rodape a,
+  .pagina-produtos .endereco-rodape p {
+    font-size: 11px;
+  }
+
+  .creditos {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+}
+
+
+/* =====================================================
+   CELULARES PEQUENOS
+===================================================== */
+
+@media (max-width: 380px) {
+
+  .pagina-produtos .produtos-abertura {
+    padding-right: 6%;
+    padding-left: 6%;
+  }
+
+  .pagina-produtos .abertura-conteudo h1 {
+    font-size: 36px;
+  }
+
+  .pagina-produtos .catalogo-conteudo,
+  .pagina-produtos .guia-conteudo {
+    width: 90%;
+  }
+
+  .pagina-produtos .grade-produtos {
+    gap: 8px;
+  }
+
+  .pagina-produtos .produto-conteudo {
+    padding: 10px 8px;
+  }
+
+  .pagina-produtos .produto-conteudo h3 {
+    font-size: 17px;
+  }
+
+  .pagina-produtos .produto-conteudo > p {
+    font-size: 8px;
+  }
+
+  .pagina-produtos .filtro-produto {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .pagina-produtos .convite-comercial {
+    padding: 24px 18px;
+  }
+
+}
+
+
+/* =====================================================
+   ACESSIBILIDADE
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pagina-produtos *,
+  .pagina-produtos *::before,
+  .pagina-produtos *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition-duration: .01ms !important;
+  }
+
+}
+
+/* =====================================================
+   DIVISOR ORGÂNICO — ABERTURA / CATÁLOGO
+===================================================== */
+
+.pagina-produtos .divisor-produtos {
+  position: relative;
+  z-index: 3;
+  width: calc(100% + 160px);
+  height: clamp(65px, 9vw, 133px);
+  margin-top: clamp(-55px, -4vw, -25px);
+  margin-bottom: clamp(-45px, -3vw, -20px);
+  margin-left: -80px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.pagina-produtos .divisor-produtos svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+
+/* TABLETS */
+
+@media (max-width: 760px) {
+
+  .pagina-produtos .divisor-produtos {
+    width: calc(100% + 100px);
+    height: 75px;
+    margin-left: -50px;
+  }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+
+  .pagina-produtos .divisor-produtos {
+    width: calc(100% + 120px);
+    height: 58px;
+    margin-top: -25px;
+    margin-bottom: -20px;
+    margin-left: -60px;
+  }
+
+}
+
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 360px) {
+
+  .pagina-produtos .divisor-produtos {
+    width: calc(100% + 140px);
+    height: 52px;
+    margin-left: -70px;
+  }
+
+}

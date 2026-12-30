@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre em contato com a Grão Nobre. Estamos prontos para atender você e esclarecer suas dúvidas.">
+  <meta name="theme-color" content="#f1e8d8">
+
+  <title>Contato | Grão Nobre</title>
+
+  <link rel="stylesheet" href="../../fontes.css">
+  <link rel="stylesheet" href="../../estilos.css">
+  <link rel="stylesheet" href="contato.css">
+  <link rel="shortcut icon" href="../../assets/icon.jpg" type="image/x-icon">
+</head>
+
+<body>
+  <!-- CABEÇALHO -->
+  <header class="cabecalho">
+    <div class="cabecalho-conteudo">
+
+      <nav class="navegacao-desktop navegacao-esquerda" aria-label="Navegação principal">
+        <a href="../../index.html">Início</a>
+        <a href="../Historia/historia.html">Nossa história</a>
+        <a href="../Produtos/produtos.html">Produtos</a>
+      </nav>
+
+      <a class="marca-cabecalho" href="../../index.html" aria-label="Grão Nobre, início">
+        <img src="../../assets/marca-cabecalho.png" alt="Grão Nobre">
+      </a>
+
+      <nav class="navegacao-desktop navegacao-direita" aria-label="Navegação complementar">
+        <a href="../Blog/blog.html">Blog</a>
+        <a href="../Faq/faq.html">FAQ</a>
+        <a href="contato.html" class="atual" aria-current="page">Contato</a>
+      </nav>
+
+      <button class="alternar-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-celular">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+
+    <nav id="menu-celular" class="navegacao-celular" aria-label="Navegação no celular" hidden>
+      <a href="../../index.html">Início</a>
+      <a href="../Historia/historia.html">Nossa história</a>
+      <a href="../Produtos/produtos.html">Produtos</a>
+      <a href="../Blog/blog.html">Blog</a>
+      <a href="../Faq/faq.html">FAQ</a>
+      <a href="contato.html" class="atual" aria-current="page">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- APRESENTAÇÃO -->
+    <section class="contato-introducao">
+      <div class="contato-introducao-conteudo">
+
+        <span class="contato-etiqueta">Estamos aqui para você</span>
+        <h1> Vamos conversar?<span>Será um prazer atender você.</span></h1>
+        <p>Tem alguma dúvida, sugestão ou deseja conhecer melhor nossos produtos? Entre em contato com a nossa equipe. Estamos prontos para ajudar.</p>
+        <a href="#formulario-contato" class="botao-contato">Fale conosco<span aria-hidden="true">→</span></a>
+
+      </div>
+
+      <div class="contato-ilustracao" aria-hidden="true">
+        <div class="contato-imagem">
+        <img src="../../assets/embalagem4.png" alt="Xícara de café Grão Nobre">
+        </div>
+      </div>
+    </section>
+
+    <!-- ÁREA DE CONTATO -->
+    <section class="secao-contato" id="formulario-contato">
+      <div class="contato-titulo">
+        <span class="contato-etiqueta">Entre em contato</span>
+        <h2>Como podemos ajudar?</h2>
+        <p>Preencha o formulário abaixo e envie sua mensagem para nossa equipe.</p>
+      </div>
+
+      <div class="contato-layout">
+
+        <!-- INFORMAÇÕES -->
+        <aside class="contato-informacoes">
+
+          <div class="informacoes-texto">
+            <span class="informacoes-etiqueta">Grão Nobre</span>
+            <h3>Estamos à disposição para ouvir você.</h3>
+            <p>
+              Escolha o canal de atendimento que preferir. Nossa equipe
+              ficará feliz em conversar com você.
+            </p>
+          </div>
+
+          <div class="informacao-item">
+            <span class="informacao-icone" aria-hidden="true">
+              <img src="../../assets/icone-telefone.svg" alt="">
+            </span>
+
+            <div>
+              <span>Telefone</span>
+              <a href="tel:+553134567820">(31) 3456-7820</a>
+            </div>
+          </div>
+
+          <div class="informacao-item">
+            <span class="informacao-icone" aria-hidden="true">
+              <img src="../../assets/icone-email.svg" alt="">
+            </span>
+
+            <div>
+              <span>E-mail</span>
+              <a href="mailto:contato@graonobre.com.br">
+                contato@graonobre.com.br
+              </a>
+            </div>
+          </div>
+
+          <div class="informacao-item">
+            <span class="informacao-icone" aria-hidden="true">
+              <img src="../../assets/icone-local.svg" alt="">
+            </span>
+
+            <div>
+              <span>Endereço</span>
+              <p>Av. dos Cafezais, 850 – Distrito Industrial</p>
+            </div>
+          </div>
+
+          <div class="contato-horario">
+            <span>Horário de atendimento</span>
+            <p>Segunda a sexta-feira</p>
+            <strong>08h às 18h</strong>
+          </div>
+
+        </aside>
+
+
+        <!-- FORMULÁRIO -->
+        <div class="contato-formulario">
+
+          <div class="formulario-cabecalho">
+            <h3>Envie sua mensagem</h3>
+            <p>Os campos marcados com * são obrigatórios.</p>
+          </div>
+
+          <form id="form-contato" novalidate>
+
+            <div class="campo-grupo">
+              <label for="nome">Nome completo *</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Digite seu nome"
+                autocomplete="name"
+                required
+              >
+              <small class="erro-campo"></small>
+            </div>
+
+            <div class="campo-linha">
+
+              <div class="campo-grupo">
+                <label for="email">E-mail *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="seuemail@exemplo.com"
+                  autocomplete="email"
+                  required
+                >
+                <small class="erro-campo"></small>
+              </div>
+
+              <div class="campo-grupo">
+                <label for="telefone">Telefone *</label>
+                <input
+                  type="tel"
+                  id="telefone"
+                  name="telefone"
+                  placeholder="(00) 00000-0000"
+                  autocomplete="tel"
+                  maxlength="15"
+                  required
+                >
+                <small class="erro-campo"></small>
+              </div>
+
+            </div>
+
+            <div class="campo-grupo">
+              <label for="assunto">Assunto *</label>
+
+              <select id="assunto" name="assunto" required>
+                <option value="" disabled selected>Selecione um assunto</option>
+                <option value="Informações sobre produtos">Informações sobre produtos</option>
+                <option value="Atendimento comercial">Atendimento comercial</option>
+                <option value="Parcerias comerciais">Parcerias comerciais</option>
+                <option value="Dúvidas e sugestões">Dúvidas e sugestões</option>
+                <option value="Outros assuntos">Outros assuntos</option>
+              </select>
+
+              <small class="erro-campo"></small>
+            </div>
+
+            <div class="campo-grupo">
+              <label for="mensagem">Sua mensagem *</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="5"
+                placeholder="Escreva sua mensagem..."
+                required
+              ></textarea>
+              <small class="erro-campo"></small>
+            </div>
+
+            <label class="campo-consentimento">
+              <input type="checkbox" id="consentimento" required>
+              <span>
+                Confirmo que as informações preenchidas estão corretas.
+              </span>
+            </label>
+
+            <button class="botao-enviar" type="submit">
+              Enviar mensagem
+              <span aria-hidden="true">→</span>
+            </button>
+
+            <p class="aviso-formulario">
+              Este formulário é demonstrativo. Nenhum dado será armazenado ou enviado.
+            </p>
+
+            <div
+              class="mensagem-formulario"
+              id="mensagem-formulario"
+              role="status"
+              aria-live="polite"
+              hidden
+            ></div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CHAMADA FINAL -->
+    <section class="contato-final">
+      <div class="contato-final-conteudo">
+        <span>Grão Nobre</span>
+        <h2>Uma boa conversa começa com um bom café.</h2>
+        <p>
+          Estamos prontos para fazer parte dos seus melhores momentos.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+
+    <div class="rodape-conteudo">
+
+      <div class="marca-rodape">
+        <img
+          src="../../assets/marca-rodape.png"
+          alt="Grão Nobre — A força que nos move a cada dia"
+        >
+      </div>
+
+      <h2>Central de Atendimento</h2>
+
+      <div class="telefones-rodape">
+
+        <div>
+          <span>Comercial</span>
+          <a href="tel:+553134567820">
+            <img src="../../assets/icone-telefone.svg" alt="">
+            (31) 3456-7820
+          </a>
+        </div>
+
+        <div>
+          <span>SAC</span>
+          <a href="tel:+553134567820">
+            <img src="../../assets/icone-telefone.svg" alt="">
+            (31) 3456-7820
+          </a>
+        </div>
+
+      </div>
+
+      <div class="endereco-rodape">
+
+        <a href="mailto:contato@graonobre.com.br">
+          <span class="marca-email">
+            <img src="../../assets/contorno-email.svg" alt="">
+            <img src="../../assets/icone-email.svg" alt="">
+          </span>
+          contato@graonobre.com.br
+        </a>
+
+        <p>
+          <img src="../../assets/icone-local.svg" alt="">
+          Av. dos Cafezais, 850 – Distrito Industrial
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="creditos">
+
+      <span>© 2026 Grão Nobre. Todos os direitos reservados.</span>
+
+      <span>
+        Desenvolvido por
+        <a class="credito-mps" href="https://mpsweb.com.br" target="_blank" rel="noopener noreferrer">
+          <strong>Mps Web</strong>
+        </a>
+        e
+        <a class="credito-miguel" href="https://miguelpoquiviqui.github.io/miguel/" target="_blank" rel="noopener noreferrer">
+          Miguel Poquivi qui
+        </a>.
+      </span>
+
+    </div>
+
+  </footer>
+
+  <script src="contato.js"></script>
+
+</body>
+</html>

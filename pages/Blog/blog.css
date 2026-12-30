@@ -1,0 +1,1368 @@
+
+/* =====================================================
+   GRÃO NOBRE — BLOG
+===================================================== */
+
+.pagina-blog {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: var(--papel);
+  color: var(--marrom);
+}
+
+.pagina-blog *,
+.pagina-blog *::before,
+.pagina-blog *::after {
+  box-sizing: border-box;
+}
+
+.pagina-blog img {
+  display: block;
+  max-width: 100%;
+}
+
+.pagina-blog a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pagina-blog h1,
+.pagina-blog h2,
+.pagina-blog h3,
+.pagina-blog p {
+  margin-top: 0;
+}
+
+
+/* =====================================================
+   ELEMENTOS COMPARTILHADOS
+===================================================== */
+
+.pagina-blog .texto-sobretitulo {
+  display: block;
+  color: var(--marrom);
+  font-size: clamp(9px, .68vw, 11px);
+  font-weight: 800;
+  letter-spacing: .19em;
+  line-height: 1.5;
+}
+
+.pagina-blog .link-colecao {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  width: fit-content;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(11px, .9vw, 14px);
+  font-weight: 400;
+  transition: color .25s ease;
+}
+
+.pagina-blog .link-colecao span {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: var(--creme);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  transition: background .25s ease, color .25s ease,
+    transform .25s ease;
+}
+
+.pagina-blog .link-colecao:hover span {
+  background: var(--marrom);
+  color: var(--creme);
+  transform: translate(3px, -3px);
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.pagina-blog .cabecalho {
+  color: var(--marrom);
+}
+
+.pagina-blog .cabecalho.com-fundo,
+.pagina-blog .cabecalho.menu-aberto {
+  background: var(--creme);
+}
+
+.pagina-blog .navegacao-desktop a.atual {
+  color: var(--marrom);
+}
+
+.pagina-blog .navegacao-desktop a.atual::after {
+  transform: scaleX(1);
+}
+
+.pagina-blog .navegacao-desktop a:hover {
+  color: var(--marrom);
+}
+
+.pagina-blog .navegacao-celular a.atual {
+  color: var(--marrom);
+}
+
+
+/* =====================================================
+   SECTION 1 — ABERTURA
+===================================================== */
+
+.pagina-blog .blog-abertura {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: clamp(30px, 6vw, 86px);
+  min-height: clamp(540px, 52vw, 750px);
+  padding: calc(var(--altura-cabecalho) + clamp(35px, 4vw, 58px))
+    8% clamp(100px, 11vw, 155px);
+  background: var(--papel);
+  overflow: hidden;
+}
+
+.pagina-blog .abertura-conteudo {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 620px;
+}
+
+.pagina-blog .abertura-conteudo .texto-sobretitulo {
+  margin-bottom: clamp(17px, 2vw, 28px);
+}
+
+.pagina-blog .abertura-conteudo h1 {
+  margin: 0;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(40px, 5.3vw, 76px);
+  font-weight: 400;
+  line-height: 1.13;
+  letter-spacing: -.045em;
+}
+
+.pagina-blog .abertura-conteudo h1 span {
+  display: block;
+}
+
+.pagina-blog .abertura-conteudo > p {
+  max-width: 440px;
+  margin: clamp(19px, 2.1vw, 30px) 0
+    clamp(22px, 2.5vw, 36px);
+  color: #8a796e;
+  font-size: clamp(11px, .95vw, 14px);
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+.pagina-blog .abertura-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 1 / .88;
+}
+
+
+.pagina-blog .abertura-circulo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* =====================================================
+   DIVISOR ORGÂNICO
+===================================================== */
+
+.pagina-blog .divisor-blog {
+  position: relative;
+  z-index: 3;
+  width: calc(100% + 160px);
+  height: clamp(65px, 9vw, 133px);
+  margin-top: clamp(-55px, -4vw, -25px);
+  margin-bottom: clamp(-45px, -3vw, -20px);
+  margin-left: -80px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.pagina-blog .divisor-blog svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+
+/* =====================================================
+   SECTION 2 — REPORTAGENS
+===================================================== */
+
+.pagina-blog .reportagens {
+  padding: clamp(55px, 7vw, 100px) 0
+    clamp(100px, 11vw, 158px);
+  background: var(--papel);
+}
+
+.pagina-blog .reportagens-conteudo {
+  width: min(82%, 1180px);
+  margin: 0 auto;
+}
+
+.pagina-blog .reportagens-introducao {
+  max-width: 580px;
+  margin-bottom: clamp(25px, 3vw, 43px);
+}
+
+.pagina-blog .reportagens-introducao .texto-sobretitulo {
+  margin-bottom: 12px;
+}
+
+.pagina-blog .reportagens-introducao h2 {
+  margin-bottom: 13px;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(31px, 3.35vw, 48px);
+  font-weight: 400;
+  line-height: 1.17;
+  letter-spacing: -.035em;
+}
+
+.pagina-blog .reportagens-introducao h2 span {
+  display: block;
+}
+
+.pagina-blog .reportagens-introducao > p {
+  max-width: 480px;
+  margin-bottom: 0;
+  color: #92837a;
+  font-size: clamp(10px, .83vw, 12px);
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+
+/* FILTROS */
+
+.pagina-blog .filtros-blog {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: clamp(20px, 2vw, 29px);
+}
+
+.pagina-blog .filtro-blog {
+  min-height: 30px;
+  padding: 6px 16px;
+  border: 1px solid #e3d9cf;
+  border-radius: 30px;
+  background: transparent;
+  color: var(--marrom);
+  font-size: clamp(9px, .68vw, 10px);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease,
+    border-color .2s ease;
+}
+
+.pagina-blog .filtro-blog:hover,
+.pagina-blog .filtro-blog.ativo {
+  border-color: var(--marrom);
+  background: var(--marrom);
+  color: var(--creme);
+}
+
+.pagina-blog .filtro-blog:focus-visible,
+.pagina-blog .reportagem-abrir:focus-visible,
+.pagina-blog .modal-fechar:focus-visible {
+  outline: 3px solid var(--laranja);
+  outline-offset: 4px;
+}
+
+
+/* GRADE */
+
+.pagina-blog .grade-reportagens {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 1.6vw, 23px);
+  align-items: stretch;
+}
+
+
+/* CARD */
+
+.pagina-blog .card-reportagem {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid #e9e3dc;
+  border-radius: clamp(13px, 1.2vw, 18px);
+  background: var(--papel);
+  overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.pagina-blog .card-reportagem:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #2417130c;
+}
+
+.pagina-blog .card-reportagem[hidden] {
+  display: none !important;
+}
+
+
+/* FOTO */
+
+.pagina-blog .reportagem-imagem {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / .82;
+  background: var(--creme);
+  overflow: hidden;
+}
+
+.pagina-blog .reportagem-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.pagina-blog .card-reportagem:hover .reportagem-imagem img {
+  transform: scale(1.055);
+}
+
+.pagina-blog .reportagem-categoria {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 7px 11px;
+  border-radius: 30px;
+  background: #f1e8d8ed;
+  color: var(--marrom);
+  font-size: clamp(7px, .58vw, 9px);
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+
+/* CONTEÚDO */
+
+.pagina-blog .reportagem-conteudo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding: clamp(15px, 1.5vw, 22px);
+}
+
+.pagina-blog .reportagem-numero {
+  display: block;
+  margin-bottom: 10px;
+  color: #a49488;
+  font-size: clamp(7px, .57vw, 9px);
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.pagina-blog .reportagem-conteudo h3 {
+  margin-bottom: 11px;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(19px, 1.7vw, 24px);
+  font-weight: 400;
+  line-height: 1.28;
+}
+
+.pagina-blog .reportagem-conteudo > p {
+  min-height: 60px;
+  margin-bottom: 18px;
+  color: #94857a;
+  font-size: clamp(9px, .72vw, 11px);
+  line-height: 1.8;
+}
+
+
+/* BOTÃO */
+
+.pagina-blog .reportagem-abrir {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  margin-top: auto;
+  padding: 12px 0 0;
+  border: 0;
+  border-top: 1px solid #eee9e4;
+  background: transparent;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(10px, .75vw, 12px);
+  text-align: left;
+  cursor: pointer;
+}
+
+.pagina-blog .reportagem-abrir span {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: var(--creme);
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  transition: background .25s ease, color .25s ease;
+}
+
+.pagina-blog .reportagem-abrir:hover span {
+  background: var(--marrom);
+  color: var(--creme);
+}
+
+.pagina-blog .reportagens-rodape {
+  margin: 22px 0 0;
+  color: #aa9b90;
+  font-size: clamp(8px, .6vw, 9px);
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-align: center;
+}
+
+
+/* =====================================================
+   MODAL DAS REPORTAGENS
+===================================================== */
+
+.pagina-blog .modal-blog {
+  position: fixed;
+  z-index: 999999;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 25px;
+}
+
+.pagina-blog .modal-blog[hidden] {
+  display: none !important;
+}
+
+.pagina-blog .modal-fundo {
+  position: absolute;
+  inset: 0;
+  background: #17100ed9;
+  backdrop-filter: blur(5px);
+}
+
+.pagina-blog .modal-conteudo {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  width: min(100%, 950px);
+  max-height: min(85vh, 850px);
+  border-radius: clamp(18px, 2vw, 28px);
+  background: var(--papel);
+  overflow: hidden;
+  box-shadow: 0 25px 90px #00000030;
+  animation: abrir-modal .3s ease both;
+}
+
+@keyframes abrir-modal {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* IMAGEM DO MODAL */
+
+.pagina-blog .modal-imagem {
+  position: relative;
+  min-height: 500px;
+  background: var(--creme);
+  overflow: hidden;
+}
+
+.pagina-blog .modal-imagem img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pagina-blog .modal-imagem > span {
+  position: absolute;
+  bottom: 22px;
+  left: 22px;
+  padding: 9px 14px;
+  border-radius: 30px;
+  background: var(--creme);
+  color: var(--marrom);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+
+/* TEXTO DO MODAL */
+
+.pagina-blog .modal-texto-conteudo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(28px, 4vw, 55px);
+  overflow-y: auto;
+}
+
+.pagina-blog .modal-identificacao {
+  display: block;
+  margin-bottom: 17px;
+  color: #a18e81;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.pagina-blog .modal-texto-conteudo h2 {
+  margin-bottom: 20px;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(29px, 3.1vw, 43px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.pagina-blog .modal-divisor {
+  width: 55px;
+  height: 2px;
+  margin-bottom: 22px;
+  background: var(--laranja);
+}
+
+.pagina-blog .modal-texto-conteudo #modal-texto {
+  color: #85766c;
+  font-size: clamp(11px, .85vw, 13px);
+  line-height: 2;
+}
+
+.pagina-blog .modal-texto-conteudo #modal-texto p {
+  margin-bottom: 17px;
+}
+
+.pagina-blog .modal-texto-conteudo #modal-texto h3 {
+  margin: 22px 0 10px;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.pagina-blog .modal-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  width: fit-content;
+  margin-top: 18px;
+  padding: 11px 15px;
+  border-radius: 30px;
+  background: var(--marrom);
+  color: var(--creme);
+  font-family: var(--fonte-titulos);
+  font-size: 11px;
+  transition: background .25s ease;
+}
+
+.pagina-blog .modal-link:hover {
+  background: var(--laranja);
+}
+
+.pagina-blog .modal-link span {
+  font-family: Arial, sans-serif;
+}
+
+
+/* FECHAR MODAL */
+
+.pagina-blog .modal-fechar {
+  position: absolute;
+  z-index: 5;
+  top: 15px;
+  right: 15px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #24171320;
+  border-radius: 50%;
+  background: var(--creme);
+  color: var(--marrom);
+  font-size: 25px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease,
+    transform .2s ease;
+}
+
+.pagina-blog .modal-fechar:hover {
+  background: var(--marrom);
+  color: var(--creme);
+  transform: rotate(90deg);
+}
+
+
+/* =====================================================
+   SECTION 3 — DESTAQUE EDITORIAL
+===================================================== */
+
+.pagina-blog .blog-destaque {
+  display: grid;
+  grid-template-columns: 1fr .95fr;
+  align-items: center;
+  gap: clamp(35px, 6vw, 86px);
+  width: min(82%, 1180px);
+  margin: 0 auto;
+  padding: clamp(55px, 7vw, 100px) 0;
+}
+
+.pagina-blog .destaque-conteudo {
+  max-width: 520px;
+}
+
+.pagina-blog .destaque-conteudo .texto-sobretitulo {
+  margin-bottom: 13px;
+}
+
+.pagina-blog .destaque-conteudo h2 {
+  margin-bottom: 16px;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(31px, 3.35vw, 48px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.pagina-blog .destaque-conteudo h2 span {
+  display: block;
+}
+
+.pagina-blog .destaque-conteudo > p {
+  max-width: 460px;
+  margin-bottom: 25px;
+  color: #8c796d;
+  font-size: clamp(10px, .83vw, 12px);
+  line-height: 1.9;
+}
+
+.pagina-blog .destaque-visual {
+  display: grid;
+  gap: 13px;
+  min-width: 0;
+}
+
+.pagina-blog .destaque-visual img {
+  width: 100%;
+  aspect-ratio: 1.15 / 1;
+  border-radius: clamp(20px, 2.1vw, 30px);
+  object-fit: cover;
+}
+
+.pagina-blog .destaque-legenda {
+  color: #a18e81;
+  font-size: clamp(7px, .58vw, 9px);
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-align: right;
+}
+
+
+/* =====================================================
+   SECTION 4 — CONVITE
+===================================================== */
+
+.pagina-blog .blog-convite {
+  display: grid;
+  grid-template-columns: 1fr .85fr;
+  align-items: center;
+  gap: clamp(30px, 6vw, 86px);
+  width: min(84%, 1210px);
+  margin: clamp(30px, 5vw, 72px) auto
+    clamp(85px, 10vw, 144px);
+  padding: clamp(25px, 3.5vw, 50px);
+  border-radius: clamp(20px, 2.1vw, 30px);
+  background: var(--creme);
+}
+
+.pagina-blog .convite-conteudo {
+  max-width: 560px;
+}
+
+.pagina-blog .convite-conteudo .texto-sobretitulo {
+  margin-bottom: 13px;
+}
+
+.pagina-blog .convite-conteudo h2 {
+  margin-bottom: 16px;
+  color: var(--marrom);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(30px, 3.3vw, 47px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.pagina-blog .convite-conteudo h2 span {
+  display: block;
+}
+
+.pagina-blog .convite-conteudo > p {
+  max-width: 460px;
+  margin-bottom: clamp(18px, 2vw, 29px);
+  color: #8c796d;
+  font-size: clamp(10px, .8vw, 12px);
+  line-height: 1.85;
+}
+
+.pagina-blog .convite-acoes {
+  display: grid;
+  justify-items: start;
+  gap: 13px;
+}
+
+.pagina-blog .convite-acoes > span {
+  color: #a18e81;
+  font-size: clamp(8px, .62vw, 9px);
+}
+
+.pagina-blog .convite-visual {
+  display: grid;
+  justify-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.pagina-blog .convite-imagem {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.2 / 1;
+  border-radius: 50%;
+  background: #e5d4c0;
+  overflow: hidden;
+}
+
+.pagina-blog .convite-imagem img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pagina-blog .convite-legenda {
+  color: #a18e81;
+  font-size: clamp(7px, .58vw, 9px);
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-align: center;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.pagina-blog .rodape {
+  background: var(--papel);
+  color: var(--marrom);
+}
+
+.pagina-blog .credito-mps {
+  color: var(--marrom);
+  transition: color .3s ease;
+}
+
+.pagina-blog .credito-mps:hover {
+  color: cadetblue;
+}
+
+.pagina-blog .credito-miguel {
+  color: var(--marrom);
+  transition: color .3s ease;
+}
+
+.pagina-blog .credito-miguel:hover {
+  color: #7c3aed;
+}
+
+
+/* =====================================================
+   RESPONSIVIDADE — TABLETS
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .pagina-blog .blog-abertura {
+    padding-right: 6%;
+    padding-left: 6%;
+    gap: 35px;
+  }
+
+  .pagina-blog .abertura-conteudo h1 {
+    font-size: clamp(39px, 5.6vw, 58px);
+  }
+
+  .pagina-blog .reportagens-conteudo {
+    width: 86%;
+  }
+
+  .pagina-blog .blog-destaque {
+    width: 86%;
+  }
+
+  .pagina-blog .blog-convite {
+    width: 88%;
+    gap: 30px;
+  }
+
+}
+
+
+/* =====================================================
+   RESPONSIVIDADE — TABLETS PEQUENOS
+===================================================== */
+
+@media (max-width: 760px) {
+
+  .pagina-blog .blog-abertura {
+    min-height: 540px;
+    grid-template-columns: 1fr .8fr;
+    gap: 20px;
+  }
+
+  .pagina-blog .abertura-conteudo h1 {
+    font-size: clamp(34px, 6vw, 45px);
+  }
+
+  .pagina-blog .abertura-circulo {
+    width: 90%;
+  }
+
+  .pagina-blog .grade-reportagens {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pagina-blog .reportagem-conteudo h3 {
+    font-size: 22px;
+  }
+
+  .pagina-blog .blog-destaque {
+    gap: 30px;
+  }
+
+  .pagina-blog .blog-convite {
+    grid-template-columns: 1fr .75fr;
+    padding: 25px;
+  }
+
+  .pagina-blog .modal-conteudo {
+    grid-template-columns: .75fr 1.25fr;
+  }
+
+  .pagina-blog .modal-imagem {
+    min-height: 400px;
+  }
+
+}
+
+
+/* =====================================================
+   RESPONSIVIDADE — CELULARES
+===================================================== */
+
+@media (max-width: 680px) {
+
+  /* HEADER */
+
+  .pagina-blog .cabecalho {
+    background: var(--papel);
+  }
+
+  .pagina-blog .cabecalho-conteudo {
+    width: 100%;
+    height: var(--altura-cabecalho);
+    display: flex;
+    justify-content: center;
+  }
+
+  .pagina-blog .marca-cabecalho {
+    width: 150px;
+  }
+
+  .pagina-blog .navegacao-desktop {
+    display: none;
+  }
+
+  .pagina-blog .alternar-menu {
+    position: absolute;
+    right: 18px;
+    display: grid;
+    gap: 5px;
+    width: 42px;
+    height: 42px;
+    padding: 10px;
+    border: 0;
+    background: transparent;
+  }
+
+  .pagina-blog .alternar-menu span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    border-radius: 3px;
+    background: var(--marrom);
+    transition: transform .25s ease, opacity .25s ease;
+  }
+
+  .pagina-blog .cabecalho.menu-aberto .alternar-menu span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .pagina-blog .cabecalho.menu-aberto .alternar-menu span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .pagina-blog .cabecalho.menu-aberto .alternar-menu span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .pagina-blog .cabecalho .navegacao-celular:not([hidden]) {
+    display: grid;
+    padding: 4px 22px 18px;
+    gap: 0;
+    background: var(--creme);
+  }
+
+  .pagina-blog .navegacao-celular a {
+    padding: 12px 0;
+    border-bottom: 1px solid #d4c8b8;
+    color: var(--marrom);
+    font-size: 14px;
+  }
+
+
+  /* ABERTURA */
+
+  .pagina-blog .blog-abertura {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    min-height: auto;
+    padding: calc(var(--altura-cabecalho) + 45px)
+      7% 95px;
+  }
+
+  .pagina-blog .abertura-conteudo {
+    max-width: 100%;
+  }
+
+  .pagina-blog .abertura-conteudo .texto-sobretitulo {
+    margin-bottom: 17px;
+  }
+
+  .pagina-blog .abertura-conteudo h1 {
+    font-size: clamp(38px, 9.2vw, 54px);
+    line-height: 1.12;
+  }
+
+  .pagina-blog .abertura-conteudo > p {
+    max-width: 440px;
+    font-size: 11px;
+  }
+
+  .pagina-blog .abertura-visual {
+    width: min(100%, 380px);
+    margin: 0 auto;
+    aspect-ratio: 1 / .78;
+  }
+
+  .pagina-blog .abertura-circulo {
+    width: 72%;
+  }
+
+  .pagina-blog .abertura-selo {
+    width: 105px;
+  }
+
+  .pagina-blog .abertura-rodape {
+    right: 7%;
+    bottom: 30px;
+    left: 7%;
+    font-size: 7px;
+  }
+
+
+  /* DIVISOR */
+
+  .pagina-blog .divisor-blog {
+    width: calc(100% + 120px);
+    height: 58px;
+    margin-top: -25px;
+    margin-bottom: -20px;
+    margin-left: -60px;
+  }
+
+
+  /* REPORTAGENS */
+
+  .pagina-blog .reportagens {
+    padding: 55px 0 85px;
+  }
+
+  .pagina-blog .reportagens-conteudo {
+    width: 88%;
+  }
+
+  .pagina-blog .reportagens-introducao h2 {
+    font-size: clamp(30px, 8vw, 42px);
+  }
+
+  .pagina-blog .reportagens-introducao > p {
+    font-size: 10px;
+  }
+
+  .pagina-blog .filtros-blog {
+    gap: 7px;
+  }
+
+  .pagina-blog .filtro-blog {
+    min-height: 29px;
+    padding: 6px 12px;
+    font-size: 9px;
+  }
+
+  .pagina-blog .grade-reportagens {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .pagina-blog .reportagem-imagem {
+    aspect-ratio: 1 / .95;
+  }
+
+  .pagina-blog .reportagem-categoria {
+    top: 9px;
+    left: 8px;
+    padding: 6px 8px;
+    font-size: 6px;
+  }
+
+  .pagina-blog .reportagem-conteudo {
+    padding: 12px 10px;
+  }
+
+  .pagina-blog .reportagem-numero {
+    font-size: 7px;
+  }
+
+  .pagina-blog .reportagem-conteudo h3 {
+    font-size: clamp(16px, 4.5vw, 21px);
+  }
+
+  .pagina-blog .reportagem-conteudo > p {
+    min-height: 90px;
+    font-size: 9px;
+  }
+
+  .pagina-blog .reportagem-abrir {
+    font-size: 9px;
+  }
+
+  .pagina-blog .reportagem-abrir span {
+    width: 22px;
+    height: 22px;
+  }
+
+
+  /* MODAL */
+
+  .pagina-blog .modal-blog {
+    padding: 12px;
+  }
+
+  .pagina-blog .modal-conteudo {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-height: 90dvh;
+    border-radius: 17px;
+  }
+
+  .pagina-blog .modal-imagem {
+    flex: 0 0 auto;
+    min-height: 0;
+    height: clamp(160px, 28vh, 230px);
+  }
+
+  .pagina-blog .modal-imagem > span {
+    bottom: 12px;
+    left: 12px;
+    padding: 7px 10px;
+    font-size: 8px;
+  }
+
+  .pagina-blog .modal-texto-conteudo {
+    padding: 23px 20px 25px;
+  }
+
+  .pagina-blog .modal-identificacao {
+    margin-bottom: 12px;
+    font-size: 8px;
+  }
+
+  .pagina-blog .modal-texto-conteudo h2 {
+    padding-right: 24px;
+    margin-bottom: 15px;
+    font-size: clamp(25px, 7vw, 34px);
+  }
+
+  .pagina-blog .modal-divisor {
+    margin-bottom: 17px;
+  }
+
+  .pagina-blog .modal-texto-conteudo #modal-texto {
+    font-size: 11px;
+    line-height: 1.85;
+  }
+
+  .pagina-blog .modal-fechar {
+    top: 10px;
+    right: 10px;
+    width: 34px;
+    height: 34px;
+    font-size: 23px;
+  }
+
+
+  /* DESTAQUE */
+
+  .pagina-blog .blog-destaque {
+    grid-template-columns: 1fr;
+    width: 88%;
+    gap: 28px;
+    padding: 60px 0;
+  }
+
+  .pagina-blog .destaque-conteudo h2 {
+    font-size: clamp(30px, 8vw, 42px);
+  }
+
+  .pagina-blog .destaque-conteudo > p {
+    font-size: 10px;
+  }
+
+  .pagina-blog .destaque-visual img {
+    aspect-ratio: 1.2 / 1;
+  }
+
+
+  /* CONVITE */
+
+  .pagina-blog .blog-convite {
+    grid-template-columns: 1fr;
+    width: 90%;
+    gap: 30px;
+    margin: 45px auto 75px;
+    padding: 28px 23px;
+    border-radius: 22px;
+  }
+
+  .pagina-blog .convite-conteudo h2 {
+    font-size: clamp(30px, 7.8vw, 42px);
+  }
+
+  .pagina-blog .convite-conteudo > p {
+    font-size: 10px;
+  }
+
+  .pagina-blog .convite-imagem {
+    width: min(100%, 330px);
+    margin: 0 auto;
+  }
+
+
+  /* FOOTER */
+
+  .pagina-blog .marca-rodape {
+    width: min(85%, 400px);
+  }
+
+  .pagina-blog .telefones-rodape {
+    gap: 30px;
+  }
+
+  .pagina-blog .telefones-rodape span {
+    font-size: 14px;
+  }
+
+  .pagina-blog .telefones-rodape a,
+  .pagina-blog .endereco-rodape a,
+  .pagina-blog .endereco-rodape p {
+    font-size: 11px;
+  }
+
+  .pagina-blog .creditos {
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    padding: 16px 5%;
+    font-size: 10px;
+    text-align: center;
+  }
+
+}
+
+
+/* =====================================================
+   CELULARES PEQUENOS
+===================================================== */
+
+@media (max-width: 380px) {
+
+  .pagina-blog .blog-abertura {
+    padding-right: 6%;
+    padding-left: 6%;
+  }
+
+  .pagina-blog .abertura-conteudo h1 {
+    font-size: 36px;
+  }
+
+  .pagina-blog .reportagens-conteudo {
+    width: 90%;
+  }
+
+  .pagina-blog .grade-reportagens {
+    gap: 8px;
+  }
+
+  .pagina-blog .reportagem-conteudo {
+    padding: 10px 8px;
+  }
+
+  .pagina-blog .reportagem-conteudo h3 {
+    font-size: 16px;
+  }
+
+  .pagina-blog .reportagem-conteudo > p {
+    font-size: 8px;
+  }
+
+  .pagina-blog .filtro-blog {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .pagina-blog .blog-convite {
+    padding: 24px 18px;
+  }
+
+}
+
+
+/* =====================================================
+   ACESSIBILIDADE
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pagina-blog *,
+  .pagina-blog *::before,
+  .pagina-blog *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition-duration: .01ms !important;
+  }
+
+}
+
+
+/* ========================================
+   CORREÇÃO — ROLAGEM DO MODAL
+======================================== */
+
+.pagina-blog .modal-conteudo {
+  height: min(85dvh, 850px);
+  max-height: min(85dvh, 850px);
+  min-height: 0;
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.pagina-blog .modal-imagem {
+  min-height: 0;
+  height: 100%;
+}
+
+.pagina-blog .modal-texto-conteudo {
+  min-height: 0;
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #c9b9a9 transparent;
+}
+
+
+/* ========================================
+   CORREÇÃO — MODAL NO CELULAR
+======================================== */
+
+@media (max-width: 680px) {
+
+  .pagina-blog .modal-conteudo {
+    display: flex;
+    flex-direction: column;
+    height: 90dvh;
+    max-height: 90dvh;
+    min-height: 0;
+  }
+
+  .pagina-blog .modal-imagem {
+    flex: 0 0 clamp(160px, 28vh, 230px);
+    height: clamp(160px, 28vh, 230px);
+    min-height: 0;
+  }
+
+  .pagina-blog .modal-texto-conteudo {
+    flex: 1 1 0;
+    min-height: 0;
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+}

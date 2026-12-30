@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#f1e8d8">
+  <meta name="description"
+    content="Conheça a seleção de cafés Grão Nobre. Cafés tradicionais, gourmet e especiais, com diferentes perfis sensoriais.">
+
+  <title>Nossos Produtos | Grão Nobre</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Carter+One&family=Montserrat:wght@400;500;600;700;800&display=swap">
+  <link rel="shortcut icon" href="../../assets/icon.jpg" type="image/x-icon">
+
+  <!-- Estilos do projeto -->
+  <link rel="stylesheet" href="../../fontes.css">
+  <link rel="stylesheet" href="../../estilos.css">
+  <link rel="stylesheet" href="produtos.css">
+</head>
+
+<body>
+
+  <div class="pagina-produtos">
+
+    <!-- =====================================
+         CABEÇALHO
+    ====================================== -->
+
+    <header class="cabecalho">
+
+      <div class="cabecalho-conteudo">
+
+        <nav class="navegacao-desktop navegacao-esquerda" aria-label="Navegação principal">
+          <a href="../../index.html">Início</a>
+          <a href="../Historia/historia.html">Nossa história</a>
+          <a href="produtos.html" class="atual" aria-current="page">Produtos</a>
+        </nav>
+
+        <a class="marca-cabecalho" href="../../index.html" aria-label="Grão Nobre, início">
+          <img src="../../assets/marca-cabecalho.png" alt="Grão Nobre">
+        </a>
+
+        <nav class="navegacao-desktop navegacao-direita" aria-label="Navegação complementar">
+          <a href="../Blog/blog.html">Blog</a>
+          <a href="../Faq/faq.html">FAQ</a>
+          <a href="../Contato/contato.html">Contato</a>
+        </nav>
+
+        <button class="alternar-menu" type="button" aria-label="Abrir menu" aria-expanded="false"
+          aria-controls="menu-celular">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+      <nav id="menu-celular" class="navegacao-celular" aria-label="Navegação no celular" hidden>
+        <a href="../../index.html">Início</a>
+        <a href="../Historia/historia.html">Nossa história</a>
+        <a href="produtos.html" class="atual" aria-current="page">Produtos</a>
+        <a href="../Blog/blog.html">Blog</a>
+        <a href="../Faq/faq.html">FAQ</a>
+        <a href="../Contato/contato.html">Contato</a>
+      </nav>
+
+    </header>
+
+
+    <main>
+
+      <!-- =====================================
+           SECTION 1 — ABERTURA
+      ====================================== -->
+
+      <section class="produtos-abertura" aria-labelledby="titulo-produtos">
+
+        <div class="abertura-conteudo">
+
+          <span class="texto-sobretitulo">GRÃO NOBRE · NOSSA LINHA</span>
+
+          <h1 id="titulo-produtos">
+            Nossos produtos.
+            <span>Uma experiência<br>em cada grão.</span>
+          </h1>
+
+          <p>
+            Da seleção dos melhores grãos ao cuidado em cada etapa,
+            descubra cafés desenvolvidos para transformar pequenos
+            momentos em experiências especiais.
+          </p>
+
+        </div>
+
+        <div class="abertura-visual">
+
+          <div class="abertura-circulo">
+
+            <!-- INSIRA AQUI UMA FOTO DE GRÃOS DE CAFÉ OU EMBALAGEM -->
+            <img src="../../assets/embalagem3.png" alt="Seleção de cafés Grão Nobre">
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- DIVISOR DECORATIVO -->
+      <div class="divisor-produtos" aria-hidden="true">
+        <svg viewBox="0 0 1484 133" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <path
+            d="M22.5674 102.5C22.5674 102.5 86.0674 30 133.067 30C180.067 30 179.567 102.5 238.567 102.5C297.567 102.5 307.567 30 354.567 30C401.567 30 397.067 102.5 451.067 102.5C505.067 102.5 518.567 30 569.067 30C619.567 30 603.567 102.5 662.567 102.5C721.567 102.5 718.567 30 762.567 30C806.567 30 797.067 102.5 851.067 102.5C905.067 102.5 871.567 30 922.067 30C972.567 30 930.067 102.5 994.567 102.5C1059.07 102.5 1041.57 30 1112.07 30C1182.57 30 1117.07 102.5 1174.57 102.5C1232.07 102.5 1226.07 30 1280.07 30C1334.07 30 1302.07 102.5 1363.07 102.5C1424.07 102.5 1456.57 30 1456.57 30"
+            stroke-width="60" stroke="#F1E8D8" />
+        </svg>
+      </div>
+
+      <!-- =====================================
+           SECTION 2 — CATÁLOGO
+      ====================================== -->
+
+      <section class="catalogo-produtos" id="catalogo" aria-labelledby="titulo-catalogo">
+
+        <div class="catalogo-conteudo">
+
+          <div class="catalogo-introducao">
+
+            <span class="texto-sobretitulo">NOSSA SELEÇÃO</span>
+
+            <h2 id="titulo-catalogo">
+              Cada grão tem sua<br>
+              <span>personalidade.</span>
+            </h2>
+
+            <p>
+              Explore nossa linha e encontre o café ideal para acompanhar
+              seus melhores momentos.
+            </p>
+
+          </div>
+
+
+          <!-- FILTROS -->
+
+          <div class="filtros-produtos" aria-label="Filtrar produtos">
+
+            <button class="filtro-produto ativo" type="button" data-filtro="todos" aria-pressed="true">
+              Todos
+            </button>
+
+            <button class="filtro-produto" type="button" data-filtro="graos" aria-pressed="false">
+              Em grãos
+            </button>
+
+            <button class="filtro-produto" type="button" data-filtro="moido" aria-pressed="false">
+              Moído
+            </button>
+
+            <button class="filtro-produto" type="button" data-filtro="especiais" aria-pressed="false">
+              Especiais
+            </button>
+
+          </div>
+
+
+          <!-- PRODUTOS -->
+
+          <div class="grade-produtos">
+
+            <!-- PRODUTO 01 -->
+
+            <article class="card-produto" data-categoria="graos">
+
+              <div class="produto-imagem imagem-classico">
+
+                <span class="produto-etiqueta">EM GRÃOS</span>
+
+                <!-- INSIRA A FOTO DA EMBALAGEM CLÁSSICO -->
+                <img src="../../assets/embalagem6.png" alt="Embalagem do café Clássico Grão Nobre">
+
+              </div>
+
+              <div class="produto-conteudo">
+
+                <span class="produto-identificacao">01 / LINHA TRADICIONAL</span>
+
+                <h3>Clássico</h3>
+
+                <p>
+                  Equilibrado e tradicional, com uma combinação marcante
+                  para acompanhar todos os dias.
+                </p>
+
+                <div class="produto-caracteristicas">
+
+                  <div>
+                    <small>Notas sensoriais</small>
+                    <strong>Chocolate e nozes</strong>
+                  </div>
+
+                  <div>
+                    <small>Torra</small>
+                    <strong>Média</strong>
+                  </div>
+
+                  <div>
+                    <small>Tipo</small>
+                    <strong>Em grãos</strong>
+                  </div>
+
+                  <div>
+                    <small>Peso</small>
+                    <strong>500 g</strong>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </article>
+
+
+            <!-- PRODUTO 02 -->
+
+            <article class="card-produto" data-categoria="graos">
+
+              <div class="produto-imagem imagem-gourmet">
+
+                <span class="produto-etiqueta">EM GRÃOS</span>
+
+                <!-- INSIRA A FOTO DA EMBALAGEM GOURMET -->
+                <img src="../../assets/embalagem5.png" alt="Embalagem do café Gourmet Grão Nobre">
+
+              </div>
+
+              <div class="produto-conteudo">
+
+                <span class="produto-identificacao">02 / LINHA GOURMET</span>
+
+                <h3>Gourmet</h3>
+
+                <p>
+                  Uma experiência especial com aroma envolvente e sabor
+                  delicadamente equilibrado.
+                </p>
+
+                <div class="produto-caracteristicas">
+
+                  <div>
+                    <small>Notas sensoriais</small>
+                    <strong>Caramelo e frutas</strong>
+                  </div>
+
+                  <div>
+                    <small>Torra</small>
+                    <strong>Média</strong>
+                  </div>
+
+                  <div>
+                    <small>Tipo</small>
+                    <strong>Em grãos</strong>
+                  </div>
+
+                  <div>
+                    <small>Peso</small>
+                    <strong>500 g</strong>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </article>
+
+
+            <!-- PRODUTO 03 -->
+
+            <article class="card-produto" data-categoria="especiais">
+
+              <div class="produto-imagem imagem-especial">
+
+                <span class="produto-etiqueta">ESPECIAL</span>
+
+                <!-- INSIRA A FOTO DA EMBALAGEM ESPECIAL -->
+                <img src="../../assets/embalagem4.png" alt="Embalagem do café Especial Grão Nobre">
+
+              </div>
+
+              <div class="produto-conteudo">
+
+                <span class="produto-identificacao">03 / LINHA ESPECIAL</span>
+
+                <h3>Especial</h3>
+
+                <p>
+                  Uma seleção cuidadosa para quem aprecia descobrir
+                  novos sabores.
+                </p>
+
+                <div class="produto-caracteristicas">
+
+                  <div>
+                    <small>Notas sensoriais</small>
+                    <strong>Frutas e mel</strong>
+                  </div>
+
+                  <div>
+                    <small>Torra</small>
+                    <strong>Clara</strong>
+                  </div>
+
+                  <div>
+                    <small>Tipo</small>
+                    <strong>Em grãos</strong>
+                  </div>
+
+                  <div>
+                    <small>Peso</small>
+                    <strong>250 g</strong>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </article>
+
+
+            <!-- PRODUTO 04 -->
+
+            <article class="card-produto" data-categoria="moido">
+
+              <div class="produto-imagem imagem-tradicional">
+
+                <span class="produto-etiqueta">MOÍDO</span>
+
+                <!-- INSIRA A FOTO DA EMBALAGEM TRADICIONAL -->
+                <img src="../../assets/embalagem3.png" alt="Embalagem do café Tradicional Grão Nobre">
+
+              </div>
+
+              <div class="produto-conteudo">
+
+                <span class="produto-identificacao">04 / LINHA TRADICIONAL</span>
+
+                <h3>Tradicional</h3>
+
+                <p>
+                  O sabor familiar do café de todos os dias,
+                  com praticidade e qualidade.
+                </p>
+
+                <div class="produto-caracteristicas">
+
+                  <div>
+                    <small>Notas sensoriais</small>
+                    <strong>Cacau e cereais</strong>
+                  </div>
+
+                  <div>
+                    <small>Torra</small>
+                    <strong>Média</strong>
+                  </div>
+
+                  <div>
+                    <small>Tipo</small>
+                    <strong>Moído</strong>
+                  </div>
+
+                  <div>
+                    <small>Peso</small>
+                    <strong>500 g</strong>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </article>
+
+
+            <!-- PRODUTO 05 -->
+
+            <article class="card-produto" data-categoria="moido">
+
+              <div class="produto-imagem imagem-intenso">
+
+                <span class="produto-etiqueta">MOÍDO</span>
+
+                <!-- INSIRA A FOTO DA EMBALAGEM INTENSO -->
+                <img src="../../assets/embalagem2.png" alt="Embalagem do café Intenso Grão Nobre">
+
+              </div>
+
+              <div class="produto-conteudo">
+
+                <span class="produto-identificacao">05 / LINHA INTENSA</span>
+
+                <h3>Intenso</h3>
+
+                <p>
+                  Um café encorpado, com presença marcante
+                  e sabor prolongado.
+                </p>
+
+                <div class="produto-caracteristicas">
+
+                  <div>
+                    <small>Notas sensoriais</small>
+                    <strong>Chocolate amargo</strong>
+                  </div>
+
+                  <div>
+                    <small>Torra</small>
+                    <strong>Escura</strong>
+                  </div>
+
+                  <div>
+                    <small>Tipo</small>
+                    <strong>Moído</strong>
+                  </div>
+
+                  <div>
+                    <small>Peso</small>
+                    <strong>500 g</strong>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </article>
+
+
+            <!-- PRODUTO 06 -->
+
+            <article class="card-produto" data-categoria="especiais">
+
+              <div class="produto-imagem imagem-premium">
+
+                <span class="produto-etiqueta">ESPECIAL</span>
+
+                <!-- INSIRA A FOTO DA EMBALAGEM PREMIUM -->
+                <img src="../../assets/embalagem.png" alt="Embalagem do café Premium Grão Nobre">
+
+              </div>
+
+              <div class="produto-conteudo">
+
+                <span class="produto-identificacao">06 / LINHA PREMIUM</span>
+
+                <h3>Premium</h3>
+
+                <p>
+                  Uma experiência diferenciada, com aroma sofisticado
+                  e sabor equilibrado.
+                </p>
+
+                <div class="produto-caracteristicas">
+
+                  <div>
+                    <small>Notas sensoriais</small>
+                    <strong>Castanhas e mel</strong>
+                  </div>
+
+                  <div>
+                    <small>Torra</small>
+                    <strong>Média</strong>
+                  </div>
+
+                  <div>
+                    <small>Tipo</small>
+                    <strong>Em grãos</strong>
+                  </div>
+
+                  <div>
+                    <small>Peso</small>
+                    <strong>250 g</strong>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </div>
+
+          <p class="catalogo-observacao">
+            Conheça nossa seleção completa e descubra novas experiências em cada xícara.
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- DIVISOR DECORATIVO -->
+      <div class="divisor-produtos" aria-hidden="true">
+        <svg viewBox="0 0 1484 133" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <path
+            d="M22.5674 102.5C22.5674 102.5 86.0674 30 133.067 30C180.067 30 179.567 102.5 238.567 102.5C297.567 102.5 307.567 30 354.567 30C401.567 30 397.067 102.5 451.067 102.5C505.067 102.5 518.567 30 569.067 30C619.567 30 603.567 102.5 662.567 102.5C721.567 102.5 718.567 30 762.567 30C806.567 30 797.067 102.5 851.067 102.5C905.067 102.5 871.567 30 922.067 30C972.567 30 930.067 102.5 994.567 102.5C1059.07 102.5 1041.57 30 1112.07 30C1182.57 30 1117.07 102.5 1174.57 102.5C1232.07 102.5 1226.07 30 1280.07 30C1334.07 30 1302.07 102.5 1363.07 102.5C1424.07 102.5 1456.57 30 1456.57 30"
+            stroke-width="60" stroke="#F1E8D8" />
+        </svg>
+      </div>
+
+      <!-- =====================================
+           SECTION 3 — GUIA DE TORRA
+      ====================================== -->
+
+      <section class="guia-torra" aria-labelledby="titulo-torra">
+
+        <div class="guia-conteudo">
+
+          <div class="guia-introducao">
+
+            <span class="texto-sobretitulo">DESCUBRA OS SABORES</span>
+
+            <h2 id="titulo-torra">
+              A torra transforma cada<br>
+              <span>experiência.</span>
+            </h2>
+
+            <p>
+              A intensidade e o aroma de um café também são influenciados
+              pelo processo de torrefação. Conheça algumas possibilidades.
+            </p>
+
+          </div>
+
+
+          <div class="grade-torras">
+
+            <!-- TORRA CLARA -->
+
+            <article class="card-torra">
+
+              <div class="torra-identificacao">
+                <span class="torra-ponto torra-clara"></span>
+                <span>01 — LEVEZA</span>
+              </div>
+
+              <h3>Torra clara</h3>
+
+              <p>
+                Preserva características delicadas do grão, com acidez
+                mais evidente e notas suaves.
+              </p>
+
+              <div class="torra-detalhes">
+                <div>
+                  <small>Perfil sensorial</small>
+                  <strong>Leve e delicado</strong>
+                </div>
+
+                <div>
+                  <small>Métodos recomendados</small>
+                  <strong>V60 · Chemex · Coador</strong>
+                </div>
+              </div>
+
+            </article>
+
+
+            <!-- TORRA MÉDIA -->
+
+            <article class="card-torra torra-destaque">
+
+              <div class="torra-identificacao">
+                <span class="torra-ponto torra-media"></span>
+                <span>02 — EQUILÍBRIO</span>
+              </div>
+
+              <h3>Torra média</h3>
+
+              <p>
+                Equilíbrio entre corpo, doçura e acidez,
+                proporcionando uma experiência versátil.
+              </p>
+
+              <div class="torra-detalhes">
+                <div>
+                  <small>Perfil sensorial</small>
+                  <strong>Doce e equilibrado</strong>
+                </div>
+
+                <div>
+                  <small>Métodos recomendados</small>
+                  <strong>Filtro · Cafeteira · Prensa</strong>
+                </div>
+              </div>
+
+            </article>
+
+
+            <!-- TORRA ESCURA -->
+
+            <article class="card-torra">
+
+              <div class="torra-identificacao">
+                <span class="torra-ponto torra-escura"></span>
+                <span>03 — INTENSIDADE</span>
+              </div>
+
+              <h3>Torra escura</h3>
+
+              <p>
+                Expressa sabores intensos, com maior percepção
+                de corpo e notas de chocolate.
+              </p>
+
+              <div class="torra-detalhes">
+                <div>
+                  <small>Perfil sensorial</small>
+                  <strong>Intenso e encorpado</strong>
+                </div>
+
+                <div>
+                  <small>Métodos recomendados</small>
+                  <strong>Espresso · Moka · Prensa</strong>
+                </div>
+              </div>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================
+           SECTION 4 — CONVITE COMERCIAL
+      ====================================== -->
+
+      <section class="convite-comercial" aria-labelledby="titulo-comercial">
+
+        <div class="convite-conteudo">
+
+          <span class="texto-sobretitulo">VAMOS CONVERSAR?</span>
+
+          <h2 id="titulo-comercial">
+            Seu próximo café favorito
+            <span>começa aqui.</span>
+          </h2>
+
+          <p>
+            Seja para abastecer sua cafeteria, selecionar cafés para sua
+            empresa ou simplesmente encontrar uma nova experiência em
+            cada xícara, a Grão Nobre está pronta para atender você.
+          </p>
+
+          <div class="convite-acoes">
+
+            <a href="../Contato/contato.html" class="link-colecao">
+              Solicitar atendimento
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <span>Qualidade que aproxima pessoas.</span>
+
+          </div>
+
+        </div>
+
+
+        <div class="convite-visual">
+
+          <div class="convite-imagem">
+
+            <!-- INSIRA AQUI UMA FOTO DE CAFÉ OU DAS EMBALAGENS -->
+            <img src="../../assets/todos.png" alt="Cafés da linha Grão Nobre">
+
+          </div>
+
+          <span class="convite-legenda">
+            GRÃO NOBRE — UMA EXPERIÊNCIA QUE INSPIRA.
+          </span>
+
+        </div>
+
+      </section>
+
+    </main>
+
+
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+
+    <footer class="rodape">
+
+      <div class="rodape-conteudo">
+
+        <div class="marca-rodape">
+          <img src="../../assets/marca-rodape.png" alt="Grão Nobre — A força que nos move a cada dia">
+        </div>
+
+        <h2>Central de Atendimento</h2>
+
+        <div class="telefones-rodape">
+
+          <div>
+            <span>Comercial</span>
+            <a href="tel:+553134567820">
+              <img src="../../assets/icone-telefone.svg" alt="">
+              (31) 3456-7820
+            </a>
+          </div>
+
+          <div>
+            <span>SAC</span>
+            <a href="tel:+553134567820">
+              <img src="../../assets/icone-telefone.svg" alt="">
+              (31) 3456-7820
+            </a>
+          </div>
+
+        </div>
+
+        <div class="endereco-rodape">
+
+          <a href="mailto:contato@graonobre.com.br">
+            <span class="marca-email">
+              <img src="../../assets/contorno-email.svg" alt="">
+              <img src="../../assets/icone-email.svg" alt="">
+            </span>
+            contato@graonobre.com.br
+          </a>
+
+          <p>
+            <img src="../../assets/icone-local.svg" alt="">
+            Av. dos Cafezais, 850 – Distrito Industrial
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="creditos">
+
+        <span>© 2026 Grão Nobre. Todos os direitos reservados.</span>
+
+        <span>
+          Desenvolvido por
+          <a class="credito-mps" href="https://mpsweb.com.br" target="_blank" rel="noopener noreferrer"><strong>Mps
+              Web</strong></a>
+          e
+          <a class="credito-miguel" href="https://github.com/miguelpoquivi​qui" target="_blank"
+            rel="noopener noreferrer">Miguel Poquivi​qui</a>.
+        </span>
+
+      </div>
+
+    </footer>
+
+  </div>
+
+
+  <script src="produtos.js"></script>
+
+</body>
+
+</html>

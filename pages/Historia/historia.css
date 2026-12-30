@@ -1,0 +1,68 @@
+/* Tudo isolado em .pagina-historia */
+.pagina-historia .historia-pagina-conteudo {
+  overflow-x: clip;
+  padding-top: var(--altura-cabecalho);
+  background: var(--papel);
+}
+.pagina-historia main img { width: 100%; object-fit: cover; }
+.pagina-historia main h1,
+.pagina-historia main h2,
+.pagina-historia main h3 { margin: 0; line-height: 1.2; overflow-wrap: break-word; }
+.pagina-historia main p { margin: 14px 0 0; line-height: 1.65; font-weight: 500; }
+
+.pagina-historia .origem,
+.pagina-historia .proposito { padding: clamp(16px, 1.7vw, 24px) 3%; }
+.pagina-historia .origem-painel,
+.pagina-historia .proposito-painel {
+  max-width: 1360px;
+  margin: 0 auto;
+  border-radius: clamp(20px, 2.1vw, 30px);
+}
+.pagina-historia .origem-painel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  padding: clamp(24px, 5vw, 72px);
+  background: var(--marrom);
+  color: var(--creme);
+}
+.pagina-historia .origem h1 { font-size: clamp(32px, 4.5vw, 62px); }
+.pagina-historia .origem h1 span { color: var(--laranja); }
+.pagina-historia .origem img { aspect-ratio: 4 / 3; border-radius: 20px; }
+
+.pagina-historia .processo {
+  max-width: 1184px;
+  margin: 0 auto;
+  padding: clamp(40px, 6vw, 86px) 20px;
+}
+.pagina-historia .processo h2 { text-align: center; color: var(--laranja); font-size: clamp(30px, 4vw, 52px); }
+.pagina-historia .processo-grade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 40px);
+  margin-top: clamp(24px, 3vw, 44px);
+}
+.pagina-historia .processo article { padding: 16px 16px 24px; border-radius: 20px; background: var(--creme); }
+.pagina-historia .processo img { aspect-ratio: 4 / 3; border-radius: 12px; margin-bottom: 18px; }
+.pagina-historia .processo h3 { font: 400 clamp(21px, 2vw, 28px)/1.2 var(--fonte-titulos); }
+.pagina-historia .processo p { font-size: clamp(14px, 1.1vw, 16px); }
+
+.pagina-historia .proposito-painel {
+  padding: clamp(40px, 6vw, 86px) 24px;
+  background: var(--creme);
+  text-align: center;
+}
+.pagina-historia .proposito h2 { font-size: clamp(30px, 4vw, 52px); }
+.pagina-historia .proposito p { max-width: 600px; margin: 16px auto 28px; }
+.pagina-historia .proposito .botao-secundario { border-color: var(--marrom); background: var(--marrom); color: var(--creme); }
+
+/* Logos em texto: remova ao colar as imagens originais */
+.pagina-historia .marca-cabecalho { aspect-ratio: auto; font: 400 clamp(18px, 2vw, 28px) var(--fonte-titulos); text-align: center; text-decoration: none; white-space: nowrap; }
+.pagina-historia .marca-texto { margin: 0; font: 400 clamp(40px, 7vw, 80px) var(--fonte-titulos); }
+
+@media (max-width: 800px) {
+  .pagina-historia .origem-painel,
+  .pagina-historia .processo-grade { grid-template-columns: minmax(0, 1fr); }
+  .pagina-historia .processo { max-width: 520px; }
+}
