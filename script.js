@@ -43,8 +43,6 @@ const menuCelular = document.querySelector(".navegacao-celular");
 const linksDeNavegacao = [...document.querySelectorAll(".navegacao-desktop a, .navegacao-celular a")];
 const secoes = ["inicio", "historia", "produtos", "contato"].map((id) => document.getElementById(id));
 const janelaDetalhes = document.querySelector("#janela-detalhes");
-const janelaVideo = document.querySelector("#janela-video");
-const reprodutor = janelaVideo.querySelector("video");
 const formulario = document.querySelector(".formulario-contato");
 let ultimoBotao = null;
 
@@ -127,74 +125,188 @@ for (const botao of document.querySelectorAll(".cartao-artigo")) {
   botao.addEventListener("click", () => abrirDetalhes(artigos[botao.dataset.artigo], botao));
 }
 
-const caminhosDosVideos = {
-  publicacoes: ["", "", "", "", "", ""], // cole os .mp4 na ordem de data-video (0 a 5)
-};
-
 (() => {
+
   const janelaVideo = document.getElementById("janelaVideo");
   const reprodutor = document.getElementById("reprodutor");
   const avisoVideo = document.getElementById("avisoVideo");
-  if (!janelaVideo || !reprodutor || !avisoVideo) return;
 
-  // usa a sua abrirJanela, se já existir
-  const abrir = typeof abrirJanela === "function"
-    ? abrirJanela
-    : (janela) => { if (!janela.open) janela.showModal(); };
+  const descricao = document.getElementById("reelsDescricao");
 
+  if (!janelaVideo || !reprodutor) return;
+
+  // CAMINHOS DOS VIDEOS
+  const caminhosDosVideos = {
+    publicacoes: [
+      "./assets/video/1.mp4",
+      "./assets/video/2.mp4",
+      "./assets/video/3.mp4",
+      "./assets/video/4.mp4",
+      "./assets/video/5.mp4",
+      "./assets/video/6.mp4"
+    ]
+  };
+
+  // DESCRICOES
+  const descricoes = [
+    "Conheça o aroma e a qualidade dos nossos grãos.",
+    "Um café preparado na hora transforma qualquer momento.",
+    "Intensidade, aroma e sabor em cada espresso.",
+    "Sua pausa merece um café especial.",
+    "Descubra novos sabores em cada xícara.",
+    "Sempre existe um bom motivo para tomar mais um café."
+  ];
+
+  let ultimoBotao = null;
+
+  const botaoCurtir = janelaVideo.querySelector(".curtir-reels");
+  const botaoSalvar = janelaVideo.querySelector(".salvar-reels");
+  const botaoCompartilhar = janelaVideo.querySelector(".compartilhar-reels");
+
+  // LIMPAR VIDEO
   function limparReprodutor() {
     reprodutor.pause();
     reprodutor.removeAttribute("src");
     reprodutor.load();
   }
 
-  for (const botao of document.querySelectorAll(".miniatura-video")) {
+  // ABRIR REELS
+  document.querySelectorAll(".miniatura-video").forEach(botao => {
+
     botao.addEventListener("click", () => {
-      const caminho = caminhosDosVideos.publicacoes[Number(botao.dataset.video)] || "";
+
+      const indice = Number(botao.dataset.video);
+      const caminho = caminhosDosVideos.publicacoes[indice];
+
       const foto = botao.querySelector(".foto-video");
 
+      ultimoBotao = botao;
+
       limparReprodutor();
-      if (foto) reprodutor.poster = foto.src;
-      janelaVideo.setAttribute("aria-label", botao.getAttribute("aria-label"));
-      janelaVideo.classList.add("modal-reels");
-      avisoVideo.textContent = "Vídeo ainda não adicionado";
-      avisoVideo.hidden = Boolean(caminho);
-      if (caminho) reprodutor.src = caminho;
 
-      abrir(janelaVideo, botao);
-      if (caminho) reprodutor.play().catch(() => {});
+      // RESETAR INTERACOES
+      botaoCurtir.classList.remove("ativo");
+      botaoCurtir.setAttribute("aria-pressed", "false");
+
+      botaoSalvar.classList.remove("ativo");
+      botaoSalvar.setAttribute("aria-pressed", "false");
+
+      // INFORMACOES
+      descricao.textContent = descricoes[indice] || "Conheça o universo Grão Nobre.";
+
+      if (foto) {
+        reprodutor.poster = foto.src;
+      }
+
+      // VIDEO
+      avisoVideo.hidden = true;
+
+      if (caminho) {
+        reprodutor.src = caminho;
+      } else {
+        avisoVideo.textContent = "Vídeo ainda não adicionado.";
+        avisoVideo.hidden = false;
+      }
+
+      // ABRIR MODAL
+      janelaVideo.showModal();
+
+      document.body.classList.add("janela-aberta");
+
+      // REPRODUCAO
+      if (caminho) {
+        reprodutor.play().catch(() => {});
+      }
+
     });
-  }
 
+  });
+
+  // CURTIR
+  botaoCurtir.addEventListener("click", () => {
+
+    const ativo = botaoCurtir.classList.toggle("ativo");
+
+    botaoCurtir.setAttribute("aria-pressed", String(ativo));
+
+  });
+
+  // SALVAR
+  botaoSalvar.addEventListener("click", () => {
+
+    const ativo = botaoSalvar.classList.toggle("ativo");
+
+    botaoSalvar.setAttribute("aria-pressed", String(ativo));
+
+  });
+
+  // COMPARTILHAR
+  botaoCompartilhar.addEventListener("click", async () => {
+
+    const dados = {
+      title: "Grão Nobre",
+      text: descricao.textContent,
+      url: window.location.href
+    };
+
+    try {
+
+      if (navigator.share) {
+        await navigator.share(dados);
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(dados.url);
+        botaoCompartilhar.setAttribute("aria-label", "Link copiado");
+      }
+
+    } catch (erro) {
+      if (erro.name !== "AbortError") {
+        console.error("Não foi possível compartilhar:", erro);
+      }
+    }
+
+  });
+
+  // ERRO DE CARREGAMENTO
   reprodutor.addEventListener("error", () => {
+
     if (!reprodutor.getAttribute("src")) return;
-    avisoVideo.textContent = "Não foi possível carregar o vídeo";
+
+    avisoVideo.textContent = "Não foi possível carregar o vídeo.";
     avisoVideo.hidden = false;
+
   });
 
-  janelaVideo.addEventListener("close", () => {
-    limparReprodutor();
-    janelaVideo.classList.remove("modal-reels");
-    avisoVideo.hidden = true;
+  // FECHAR
+  janelaVideo.querySelector(".fechar-video").addEventListener("click", () => {
+    janelaVideo.close();
   });
+
+  // CLICAR FORA
+  janelaVideo.addEventListener("click", evento => {
+
+    if (evento.target === janelaVideo) {
+      janelaVideo.close();
+    }
+
+  });
+
+  // LIMPAR AO FECHAR
+  janelaVideo.addEventListener("close", () => {
+
+    limparReprodutor();
+
+    avisoVideo.hidden = true;
+
+    document.body.classList.remove("janela-aberta");
+
+    ultimoBotao?.focus({ preventScroll: true });
+
+    ultimoBotao = null;
+
+  });
+
 })();
 
-for (const janela of [janelaDetalhes, janelaVideo]) {
-  janela.querySelector(".fechar-janela").addEventListener("click", () => janela.close());
-  janela.addEventListener("click", (evento) => {
-    if (evento.target === janela) janela.close();
-  });
-  janela.addEventListener("close", () => {
-    document.body.classList.remove("janela-aberta");
-    if (janela === janelaVideo && reprodutor.hasAttribute("src")) {
-      reprodutor.pause();
-      reprodutor.removeAttribute("src");
-      reprodutor.load();
-    }
-    ultimoBotao?.focus({ preventScroll: true });
-    ultimoBotao = null;
-  });
-}
 
 janelaDetalhes.querySelector(".consultar-cafe").addEventListener("click", (evento) => {
   formulario.elements.mensagem.value = "Tenho interesse no café " + evento.currentTarget.dataset.cafe + ".";
@@ -325,6 +437,8 @@ function iniciarAbertura() {
 
   quadro = requestAnimationFrame(animar);
 }
+
+/*Vídeo da Hero*/
 const videoDestaque = document.querySelector("#video-destaque");
 const destaque = videoDestaque.closest(".destaque");
 const movimentoReduzido = window.matchMedia("(prefers-reduced-motion: reduce)");
