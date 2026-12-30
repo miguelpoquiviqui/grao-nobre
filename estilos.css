@@ -312,7 +312,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   height: clamp(120px, 29vw, 400px);
   padding: clamp(8px, 1vw, 14px) 0;
   overflow: visible;
-  background: url("../assets/Simple Shiny.svg") center / cover no-repeat;
+  background: url("../assets/SimpleShiny.svg") center / cover no-repeat;
 }
 
 .canecas img {
