@@ -127,47 +127,147 @@
         </div>
         <img class="mascote" src="./assets/mascotes.png" alt="">
       </section>
+<section class="secao-videos" aria-labelledby="titulo-videos">
+  <div class="painel-social">
 
-      <section class="secao-videos" aria-labelledby="titulo-videos">
-        <div class="painel-social">
-          <h2 id="titulo-videos">Faça parte do universo <span>Grão Nobre</span>!</h2>
-          <p>Acompanhe nossas novidades, descubra novos sabores e compartilhe sua paixão por café com a gente.</p>
-          <div class="grade-videos">
-            <button class="miniatura-video" type="button" data-video="0" aria-label="Reproduzir vídeo sobre o aroma dos grãos">
-              <img class="foto-video" src="./assets/video-aroma.png" alt="">
-              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
-            </button>
-            <button class="miniatura-video" type="button" data-video="1" aria-label="Reproduzir vídeo sobre café passado na hora">
-              <img class="foto-video" src="./assets/video-cafe-passado.png" alt="">
-              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
-            </button>
-            <button class="miniatura-video" type="button" data-video="2" aria-label="Reproduzir vídeo sobre espresso">
-              <img class="foto-video" src="./assets/video-espresso.png" alt="">
-              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
-            </button>
-            <button class="miniatura-video" type="button" data-video="3" aria-label="Reproduzir vídeo sobre uma pausa para o café">
-              <img class="foto-video" src="./assets/video-pausa.png" alt="">
-              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
-            </button>
-            <button class="miniatura-video" type="button" data-video="4" aria-label="Reproduzir vídeo sobre sabores em cada xícara">
-              <img class="foto-video" src="./assets/video-sabores.png" alt="">
-              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
-            </button>
-            <button class="miniatura-video" type="button" data-video="5" aria-label="Reproduzir vídeo sobre a sua próxima xícara">
-              <img class="foto-video" src="./assets/video-xicara.png" alt="">
-              <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
-            </button>
-          </div>
-          <img class="embalagem-contato" src="./assets/embalagem.png" alt="">
+    <h2 id="titulo-videos">
+      Faça parte do universo <span>Grão Nobre</span>!
+    </h2>
+
+    <p>
+      Acompanhe nossas novidades, descubra novos sabores e compartilhe sua paixão por café com a gente.
+    </p>
+
+    <div class="grade-videos">
+
+      <button class="miniatura-video" type="button" data-video="0"
+        aria-label="Reproduzir vídeo sobre o aroma dos grãos">
+        <img class="foto-video" src="./assets/video-aroma.png" alt="">
+        <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+      </button>
+
+      <button class="miniatura-video" type="button" data-video="1"
+        aria-label="Reproduzir vídeo sobre café passado na hora">
+        <img class="foto-video" src="./assets/video-cafe-passado.png" alt="">
+        <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+      </button>
+
+      <button class="miniatura-video" type="button" data-video="2"
+        aria-label="Reproduzir vídeo sobre espresso">
+        <img class="foto-video" src="./assets/video-espresso.png" alt="">
+        <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+      </button>
+
+      <button class="miniatura-video" type="button" data-video="3"
+        aria-label="Reproduzir vídeo sobre uma pausa para o café">
+        <img class="foto-video" src="./assets/video-pausa.png" alt="">
+        <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+      </button>
+
+      <button class="miniatura-video" type="button" data-video="4"
+        aria-label="Reproduzir vídeo sobre sabores em cada xícara">
+        <img class="foto-video" src="./assets/video-sabores.png" alt="">
+        <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+      </button>
+
+      <button class="miniatura-video" type="button" data-video="5"
+        aria-label="Reproduzir vídeo sobre a sua próxima xícara">
+        <img class="foto-video" src="./assets/video-xicara.png" alt="">
+        <img class="icone-reproduzir" src="./assets/icone-reproduzir.svg" alt="">
+      </button>
+
+    </div>
+
+    <img class="embalagem-contato" src="./assets/embalagem.png" alt="">
+
+  </div>
+</section>
+
+
+<dialog id="janelaVideo" class="modal-reels" aria-label="Reprodução de vídeo">
+
+  <div class="reels-conteudo">
+
+    <button class="fechar-video" type="button" aria-label="Fechar vídeo">
+      &times;
+    </button>
+
+    <div class="reels-tela">
+
+      <video
+        id="reprodutor"
+        playsinline
+        preload="metadata"
+      ></video>
+
+      <div class="reels-informacoes">
+
+        <div class="reels-perfil">
+          <img src="./assets/icon.jpg" alt="Grão Nobre">
+          <strong>Grão Nobre</strong>
         </div>
-      </section>
 
-<dialog id="janelaVideo" aria-label="Vídeo">
-  <form method="dialog">
-    <button class="fechar-video" aria-label="Fechar vídeo">×</button>
-  </form>
-  <video id="reprodutor" controls playsinline preload="metadata"></video>
-  <p id="avisoVideo" role="status" hidden>Vídeo ainda não adicionado</p>
+        <p id="reelsDescricao">
+          Descubra novos sabores e momentos especiais com a Grão Nobre.
+        </p>
+
+        <span class="reels-musica">
+          ♪ Grão Nobre · Experiência em cada xícara
+        </span>
+
+      </div>
+
+      <div class="reels-acoes">
+
+        <button class="acao-reels curtir-reels" type="button"
+          aria-label="Curtir vídeo" aria-pressed="false">
+
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"
+              stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+
+        </button>
+
+        <span class="contador-curtidas">Curtir</span>
+
+        <button class="acao-reels compartilhar-reels" type="button"
+          aria-label="Compartilhar vídeo">
+
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 16V3m0 0L7 8m5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"
+              stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+
+        </button>
+
+        <span>Compartilhar</span>
+
+        <button class="acao-reels salvar-reels" type="button"
+          aria-label="Salvar vídeo" aria-pressed="false">
+
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4V4.5Z"
+              stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+
+        </button>
+
+        <span>Salvar</span>
+
+      </div>
+
+    </div>
+
+    <p id="avisoVideo" role="status" hidden>
+      Não foi possível carregar o vídeo.
+    </p>
+
+  </div>
+
 </dialog>
 
 
@@ -249,8 +349,8 @@
         </div>
       </div>
       <div class="creditos">
-        <span>Desenvolvido por<a class="credito-mps" href="https://mpsweb.com.br" target="_blank" rel="noopener noreferrer"><strong>Mps Web</strong></a> e 
-        <a class="credito-miguel" href="https://github.com/miguelpoquivi​qui" target="_blank" rel="noopener noreferrer">Miguel Poquivi​qui</a>.</span>
+        <span>© 2026 Grão Nobre. Todos os direitos reservados.</span>
+        <span>Desenvolvido por <a class="credito-mps" href="https://mpsweb.com.br" target="_blank" rel="noopener noreferrer"><strong>Mps Web</strong></a> e <a class="credito-miguel" href="https://github.com/miguelpoquivi​qui" target="_blank" rel="noopener noreferrer">Miguel Poquivi​qui</a>.</span>
       </div>
     </footer>
 
