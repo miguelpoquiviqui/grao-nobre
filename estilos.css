@@ -899,6 +899,42 @@ dialog.modal-reels[open] {
 .botao-enviar:hover, .botao-mais:hover { background: #4a3024; }
 .aviso-formulario { font-size: 13px; line-height: 1.5; }
 .aviso-formulario a { font-weight: 700; }
+.aviso-formulario.erro {
+  color: #a52b2b;
+  background: #fce8e6;
+  border: 1px solid #e9b8b3;
+}
+
+.aviso-formulario.sucesso {
+  color: #236b42;
+  background: #e5f4e9;
+  border: 1px solid #b7ddc2;
+}
+
+#status-formulario {
+  padding: 13px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 600;
+  animation: aparecerAviso .3s ease;
+}
+
+#status-formulario[hidden] {
+  display: none;
+}
+
+@keyframes aparecerAviso {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
 .perguntas { background: var(--papel); padding: clamp(30px, 3.2vw, 46px) 20px clamp(38px, 4vw, 58px); text-align: center; }
 .perguntas h2 { color: var(--laranja); font-size: clamp(34px, 3.48vw, 50px); line-height: 1.2; }
