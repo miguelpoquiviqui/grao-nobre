@@ -474,68 +474,319 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   z-index: 2;
 }
 /* ===== Modal Reels (só existe quando aberto pelo clique) ===== */
+
+/* ========================================
+   REELS - GRAO NOBRE
+======================================== */
+
 dialog.modal-reels[open] {
   position: fixed;
   inset: 0;
-  z-index: 999;
-  display: grid;
-  place-items: center;
-  align-content: center;
-  align-content: safe center; /* não corta o topo em telas baixas */
-  box-sizing: border-box;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
   width: 100%;
   max-width: none;
   height: 100%;
   max-height: none;
+
   margin: 0;
-  padding: 16px;
+  padding: 20px;
+
   border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  overflow-x: clip;
-  overflow-y: auto;
-}
-dialog.modal-reels::backdrop { background: rgb(0 0 0 / .85); }
+  background: #101010;
 
-.modal-reels[open] video {
-  display: block;
-  width: min(92vw, 420px, calc(86vh * 9 / 16));
-  width: min(92vw, 420px, calc(86dvh * 9 / 16));
-  max-width: 100%;
-  height: auto;
-  max-height: none;
-  aspect-ratio: 9 / 16;
-  object-fit: cover;
   overflow: hidden;
-  border-radius: 16px;
-  background: #120b08;
 }
 
-/* Navegadores sem aspect-ratio */
-@supports not (aspect-ratio: 9 / 16) {
-  .modal-reels[open] video { height: min(86vh, calc(92vw * 16 / 9), 746px); }
+.modal-reels::backdrop {
+  background: #101010;
 }
 
-.modal-reels[open] .fechar-video,
-.modal-reels[open] .fechar-janela {
-  position: fixed;
-  top: calc(12px + env(safe-area-inset-top, 0px));
-  right: calc(12px + env(safe-area-inset-right, 0px));
-  z-index: 1000;
-  width: 40px;
-  height: 40px;
+/* CONTEUDO */
+
+.reels-conteudo {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+}
+
+/* TELA DO VIDEO */
+
+.reels-tela {
+  position: relative;
+
+  width: min(430px, calc((100dvh - 40px) * 9 / 16));
+  height: min(760px, calc(100dvh - 40px));
+
+  aspect-ratio: 9 / 16;
+
+  background: #181818;
+  border-radius: 8px;
+
+  overflow: hidden;
+}
+
+/* VIDEO */
+
+.reels-tela video {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  background: #181818;
+}
+
+/* DEGRADE INFERIOR */
+
+.reels-tela::after {
+  content: "";
+
+  position: absolute;
+  inset: 45% 0 0;
+
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(0, 0, 0, .78)
+  );
+
+  pointer-events: none;
+}
+
+/* FECHAR */
+
+.fechar-video {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+
+  z-index: 10;
+
+  width: 42px;
+  height: 42px;
+
+  display: grid;
+  place-items: center;
+
   border: 0;
   border-radius: 50%;
-  background: #241713;
+
+  background: rgba(0, 0, 0, .4);
   color: #fff;
-  font-size: 24px;
-  line-height: 1;
+
+  font-size: 32px;
+  font-weight: 300;
+
   cursor: pointer;
+
+  transition: background .25s ease, transform .25s ease;
 }
 
-@media (max-width: 640px) {
-  dialog.modal-reels[open] { padding: 12px; }
+.fechar-video:hover {
+  background: rgba(255, 255, 255, .2);
+  transform: scale(1.08);
+}
+
+/* INFORMACOES */
+
+.reels-informacoes {
+  position: absolute;
+
+  left: 20px;
+  right: 65px;
+  bottom: 22px;
+
+  z-index: 3;
+
+  color: #fff;
+
+  text-align: left;
+}
+
+.reels-perfil {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 12px;
+}
+
+.reels-perfil img {
+  width: 38px;
+  height: 38px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .7);
+}
+
+.reels-perfil strong {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.reels-informacoes p {
+  margin: 0 0 12px;
+
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.reels-musica {
+  display: block;
+
+  font-size: 11px;
+  color: rgba(255, 255, 255, .85);
+}
+
+/* ACOES LATERAIS */
+
+.reels-acoes {
+  position: absolute;
+
+  right: 12px;
+  bottom: 22px;
+
+  z-index: 4;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 7px;
+
+  color: #fff;
+}
+
+.acao-reels {
+  display: grid;
+  place-items: center;
+
+  width: 42px;
+  height: 42px;
+
+  padding: 0;
+
+  border: 0;
+  background: transparent;
+
+  color: #fff;
+
+  cursor: pointer;
+
+  transition: transform .2s ease;
+}
+
+.acao-reels:hover {
+  transform: scale(1.15);
+}
+
+.acao-reels svg {
+  width: 27px;
+  height: 27px;
+}
+
+/* CURTIR */
+
+.curtir-reels.ativo {
+  color: #ff3b5c;
+}
+
+.curtir-reels.ativo svg {
+  fill: #ff3b5c;
+}
+
+.curtir-reels.ativo {
+  animation: animarCurtida .3s ease;
+}
+
+@keyframes animarCurtida {
+  50% {
+    transform: scale(1.3);
+  }
+}
+
+.reels-acoes span {
+  margin-bottom: 9px;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  text-align: center;
+}
+
+/* SALVAR */
+
+.salvar-reels.ativo {
+  color: var(--laranja);
+}
+
+.salvar-reels.ativo svg {
+  fill: var(--laranja);
+}
+
+/* AVISO */
+
+#avisoVideo {
+  position: absolute;
+  bottom: 10px;
+
+  z-index: 5;
+
+  color: #fff;
+  font-size: 13px;
+  text-align: center;
+}
+
+#avisoVideo[hidden] {
+  display: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  dialog.modal-reels[open] {
+    padding: 0;
+  }
+
+  .reels-tela {
+    width: 100%;
+    height: 100%;
+    max-height: none;
+
+    border-radius: 0;
+  }
+
+  .fechar-video {
+    top: 15px;
+    left: 15px;
+  }
+
+  .reels-informacoes {
+    left: 16px;
+    bottom: 25px;
+  }
+
+  .reels-acoes {
+    right: 10px;
+    bottom: 25px;
+  }
+
 }
 
 .secao-contato {
