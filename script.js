@@ -43,7 +43,6 @@ const menuCelular = document.querySelector(".navegacao-celular");
 const linksDeNavegacao = [...document.querySelectorAll(".navegacao-desktop a, .navegacao-celular a")];
 const secoes = ["inicio", "historia", "produtos", "contato"].map((id) => document.getElementById(id));
 const janelaDetalhes = document.querySelector("#janela-detalhes");
-const formulario = document.querySelector(".formulario-contato");
 let ultimoBotao = null;
 
 function alternarMenu(aberto) {
@@ -308,32 +307,87 @@ for (const botao of document.querySelectorAll(".cartao-artigo")) {
 })();
 
 
-janelaDetalhes.querySelector(".consultar-cafe").addEventListener("click", (evento) => {
-  formulario.elements.mensagem.value = "Tenho interesse no café " + evento.currentTarget.dataset.cafe + ".";
-  janelaDetalhes.close();
-  window.location.hash = "contato";
-  document.getElementById("contato").scrollIntoView({
-    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
-  });
-});
+const formulario = document.querySelector("#formulario-contato");
+const avisoFormulario = document.querySelector("#status-formulario");
 
-formulario.addEventListener("submit", (evento) => {
-  evento.preventDefault();
-  const dados = new FormData(formulario);
-  const mensagem = [
-    "Nome: " + dados.get("nome"),
-    "E-mail: " + dados.get("email"),
-    "Telefone/WhatsApp: " + dados.get("telefone"),
-    "Tipo de estabelecimento: " + dados.get("tipo"),
-    "",
-    dados.get("mensagem"),
-  ].join("\n");
-  const endereco = "mailto:contato@graonobre.com.br?subject=" + encodeURIComponent("Contato pelo site Grão Nobre")
-    + "&body=" + encodeURIComponent(mensagem);
-  formulario.querySelector(".abrir-email").href = endereco;
-  formulario.querySelector(".aviso-formulario").hidden = false;
-  window.location.href = endereco;
-});
+if (formulario && avisoFormulario) {
+
+  formulario.addEventListener("submit", (evento) => {
+
+    evento.preventDefault();
+
+    // VALIDAR CAMPOS
+    if (!formulario.checkValidity()) {
+
+      avisoFormulario.textContent =
+        "Verifique os campos obrigatórios e preencha as informações corretamente.";
+
+      avisoFormulario.className =
+        "aviso-formulario largura-total erro";
+
+      avisoFormulario.hidden = false;
+
+      formulario.reportValidity();
+
+      return;
+    }
+
+    const dados = new FormData(formulario);
+
+    // VALIDAR MENSAGEM
+    if (!dados.get("mensagem")?.trim()) {
+
+      avisoFormulario.textContent =
+        "Escreva uma mensagem antes de continuar.";
+
+      avisoFormulario.className =
+        "aviso-formulario largura-total erro";
+
+      avisoFormulario.hidden = false;
+
+      formulario.elements.mensagem.focus();
+
+      return;
+    }
+
+    // MONTAR EMAIL
+    const mensagem = [
+      "Nome: " + dados.get("nome"),
+      "E-mail: " + dados.get("email"),
+      "Telefone/WhatsApp: " + dados.get("telefone"),
+      "Tipo de estabelecimento: " + dados.get("tipo"),
+      "",
+      dados.get("mensagem")
+    ].join("\n");
+
+    const endereco =
+      "mailto:contato@graonobre.com.br?subject=" +
+      encodeURIComponent("Contato pelo site Grão Nobre") +
+      "&body=" +
+      encodeURIComponent(mensagem);
+
+    // PREPARAR LINK
+    const linkEmail = formulario.querySelector(".abrir-email");
+
+    if (linkEmail) {
+      linkEmail.href = endereco;
+    }
+
+    // MENSAGEM DE SUCESSO
+    avisoFormulario.textContent =
+      "Solicitação preparada com sucesso! Finalize o envio no seu aplicativo de e-mail.";
+
+    avisoFormulario.className =
+      "aviso-formulario largura-total sucesso";
+
+    avisoFormulario.hidden = false;
+
+    // ABRIR APLICATIVO DE EMAIL
+    window.location.href = endereco;
+
+  });
+
+}
 
 const botaoMais = document.querySelector(".botao-mais");
 const perguntasExtras = document.querySelectorAll(".pergunta-extra");
